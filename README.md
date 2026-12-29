@@ -1,6 +1,6 @@
-# Element
+# ![Element — Computational materials science. An aluminum nitride crystal lattice.](docs/banner.png)
 
-**Discover matter through computation.** A private, local laboratory for ordered Mg–Al–Si–O solids and B–Al–Si–C–N ceramics on Apple Silicon.
+**Element** runs materials simulations locally on Apple Silicon. Build, screen and compare ordered Mg–Al–Si–O solids and B–Al–Si–C–N ceramics.
 
 [Study results](benchmarks/RESULTS.md) · [Scientific methods](docs/physics.md) · [Architecture](docs/architecture.md) · [Data and licenses](docs/data.md) · [Implementation ledger](docs/ledger.md)
 

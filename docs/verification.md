@@ -1,6 +1,6 @@
 # Verification and reproduction
 
-All commands assume the repository root. The archived numerical evidence is private. Do not send generated structures, logs or exports to third parties without separate permission.
+All commands assume the repository root. The repository includes benchmark structures, solver logs and numerical results for reproduction. Keep your own generated structures, logs and exports private unless you have permission to share them.
 
 ## Local benchmarks
 
