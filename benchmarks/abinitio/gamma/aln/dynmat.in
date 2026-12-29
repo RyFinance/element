@@ -1,0 +1,3 @@
+&input
+ fildyn='element.dyn1', asr='crystal', filout='gamma.modes',
+/

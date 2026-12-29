@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Element · Ordered ceramic trials</title>
+<style>
+:root { color-scheme: light dark }
+body {font:14px/1.45 var(--font-sans,system-ui);color:var(--foreground,CanvasText);margin:0 auto;max-width:850px}
+header,nav,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between}
+select{font:inherit;color:inherit;background:var(--card,Canvas);border:1px solid var(--border,GrayText);padding:6px;border-radius:6px}
+nav{margin:14px 0;font-size:13px}
+i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+p{margin:6px 0}
+small,svg text{font-size:12px;fill:currentColor}
+svg{display:block;width:100%;height:244px;overflow:visible}
+circle{cursor:pointer;stroke:var(--background,Canvas);stroke-width:1.3px}
+circle:hover,circle:focus,circle.active{stroke:currentColor;stroke-width:2.5px;outline:none}
+footer{border-top:1px solid var(--border,GrayText);padding-top:10px;margin-top:6px;justify-content:space-between;font-variant-numeric:tabular-nums}
+#note{font-size:13px;opacity:.8}
+</style></head><body>
+<header><select id="method" aria-label="Calculation"><option value="all">CHGNet · 23 trials</option><option value="mace">MACE · 8 repeats</option><option value="tight">Tighter CHGNet · 3 repeats</option></select>
+<select id="part" aria-label="Part"><option value="4">Beam in bending</option><option value="5">Axial member</option></select></header>
+<nav id="legend" aria-label="Composition"></nav>
+<strong id="axis"></strong>
+<svg id="plot" role="group" aria-label="Excess mass versus energy above spinel and forsterite"></svg>
+<p style="text-align:center;font-size:13px">Energy above the balanced mixture (meV/atom)</p>
+<footer><b id="name"></b><span id="values"></span></footer>
+<p id="note">Select a point to inspect it. Lower left is better. Both axes show model estimates using ordered cells and clamped-ion stiffness.</p>
+<script>
+const rows=[["first", "spinel · pair 1", "Mg3Al2SiO8", 74.338, 5.645, 15.403], ["first", "spinel · pair 2", "Mg3Al2SiO8", 129.228, 4.71, 14.379], ["first", "olivine · pair 1", "Mg7Al2Si3O16", 53.345, 0.886, 14.582], ["first", "olivine · pair 2", "Mg7Al2Si3O16", 29.926, 1.257, 14.761], ["first", "olivine · pair 3", "Mg7Al2Si3O16", 37.608, 2.613, 16.904], ["first", "olivine · pair 4", "Mg7Al2Si3O16", 36.636, 1.418, 13.823], ["first", "olivine · pair 5", "Mg7Al2Si3O16", 48.748, 2.086, 15.843], ["first", "olivine · pair 6", "Mg7Al2Si3O16", 54.73, 1.242, 13.93], ["doubled", "spinel_2x · pair 1", "Mg5Al6SiO16", 35.416, 7.395, 18.177], ["doubled", "spinel_2x · pair 2", "Mg5Al6SiO16", 58.521, 5.409, 15.148], ["doubled", "spinel_2x · pair 3", "Mg5Al6SiO16", 93.619, 2.739, 9.788], ["doubled", "spinel_2x · pair 4", "Mg5Al6SiO16", 40.521, 6.945, 17.334], ["doubled", "spinel_2x · pair 5", "Mg5Al6SiO16", 38.431, 5.984, 15.938], ["doubled", "spinel_2x · pair 6", "Mg5Al6SiO16", 69.137, 4.508, 12.968], ["doubled", "spinel_2x · pair 7", "Mg5Al6SiO16", 87.601, 5.232, 14.886], ["doubled", "spinel_2x · pair 8", "Mg5Al6SiO16", 66.613, 2.943, 9.767], ["doubled", "spinel_2x · pair 9", "Mg5Al6SiO16", 51.339, 5.218, 13.684], ["doubled", "spinel_2x · pair 10", "Mg5Al6SiO16", 62.534, 2.873, 9.509], ["doubled", "spinel_2x · pair 11", "Mg5Al6SiO16", 53.199, 3.807, 10.82], ["doubled", "spinel_2x · pair 12", "Mg5Al6SiO16", 60.994, 5.287, 14.575], ["doubled", "spinel_2x · pair 13", "Mg5Al6SiO16", 40.12, 5.458, 14.137], ["doubled", "spinel_2x · pair 14", "Mg5Al6SiO16", 35.827, 6.501, 16.163], ["doubled", "spinel_2x · pair 15", "Mg5Al6SiO16", 59.636, 3.936, 11.915], ["mace", "spinel · pair 1", "Mg3Al2SiO8", 76.412, 1.497, 12.92], ["mace", "spinel · pair 2", "Mg3Al2SiO8", 162.325, 3.733, 18.222], ["mace", "olivine · pair 1", "Mg7Al2Si3O16", 65.481, 1.095, 22.59], ["mace", "olivine · pair 2", "Mg7Al2Si3O16", 34.887, 0.861, 20.631], ["mace", "olivine · pair 3", "Mg7Al2Si3O16", 44.388, 1.124, 20.311], ["mace", "olivine · pair 4", "Mg7Al2Si3O16", 43.762, 1.182, 20.114], ["mace", "olivine · pair 5", "Mg7Al2Si3O16", 59.53, 1.313, 20.893], ["mace", "olivine · pair 6", "Mg7Al2Si3O16", 68.307, 1.624, 21.718], ["tight", "olivine · pair 1", "Mg7Al2Si3O16", 53.363, 1.927, 15.374], ["tight", "olivine · pair 2", "Mg7Al2Si3O16", 29.939, 2.196, 15.293], ["tight", "olivine · pair 6", "Mg7Al2Si3O16", 54.745, 2.013, 14.076]];
+const $=id=>document.getElementById(id);
+const families=['Mg7Al2Si3O16','Mg3Al2SiO8','Mg5Al6SiO16'];
+const labels=['Mg₇Al₂Si₃O₁₆','Mg₃Al₂SiO₈','Mg₅Al₆SiO₁₆'];
+const colors=['var(--chart-1,#0b9b86)','var(--chart-2,#da8536)','var(--chart-3,#7188d5)'];
+const plot=$('plot');
+function draw(){
+ const m=$('method').value, k=Number($('part').value);
+ const data=rows.filter(r=>m==='all'?['first','doubled'].includes(r[0]):r[0]===m);
+ const w=plot.clientWidth, top=k===4?8:24;
+ $('axis').textContent='Extra mass at equal stiffness vs '+(k===4?'forsterite':'alumina');
+ $('legend').innerHTML=families.map((f,i)=>data.some(r=>r[2]===f)?'<span><i style="background:'+colors[i]+'"></i>'+labels[i]+'</span>':'').join('');
+ const x=v=>40+(w-61)*v/180, y=v=>213-198*v/top;
+ let html='';
+ for(let i=0;i<=4;i++){
+ const h=y(i*top/4);
+ html+='<path stroke="currentColor" opacity=".16" d="M40 '+h+'H'+(w-21)+'"/><text x="32" y="'+(h+4)+'" text-anchor="end">'+i*top/4+'%</text>';
+ }
+ for(let i=0;i<=180;i+=30)html+='<text x="'+x(i)+'" y="235" text-anchor="middle">'+i+'</text>';
+ html+=data.map(r=>'<circle tabindex="0" role="button" aria-label="'+r[1]+'" cx="'+x(r[3])+'" cy="'+y(r[k])+'" r="5.5" fill="'+colors[families.indexOf(r[2])]+'"/>').join('');
+ plot.innerHTML=html;
+ const dots=Array.from(plot.querySelectorAll('circle'));
+ function pick(i){
+ const r=data[i];
+ dots.forEach((d,j)=>d.classList.toggle('active',i===j));
+ $('name').textContent=labels[families.indexOf(r[2])]+' · '+r[1].replace('spinel_2x','double spinel');
+ $('values').textContent='+'+r[k].toFixed(2)+'% mass  ·  +'+r[3].toFixed(1)+' meV/atom';
+ }
+ dots.forEach((d,i)=>{d.onfocus=d.onclick=d.onmouseenter=()=>pick(i);d.onkeydown=e=>{if(['Enter',' '].includes(e.key))pick(i)}});
+ pick(data.indexOf(data.reduce((a,b)=>a[3]<b[3]?a:b)));
+}
+$('method').onchange=$('part').onchange=draw;
+new ResizeObserver(draw).observe(plot);draw();
+</script></body></html>

@@ -1,0 +1,298 @@
+{
+  "wavelength_angstrom": 1.54056,
+  "scope": "00l subset of ideal powder sticks, 4\u201390\u00b0 in 2\u03b8. Each pattern is normalized to its own strongest powder peak. These are not measured film intensities.",
+  "patterns": {
+    "alternate/fine_cell": [
+      {
+        "l": 1,
+        "two_theta_deg": 5.808913406449804,
+        "relative_intensity": 0.8228536392033181
+      },
+      {
+        "l": 2,
+        "two_theta_deg": 11.632821561216353,
+        "relative_intensity": 0.5556689294283922
+      },
+      {
+        "l": 3,
+        "two_theta_deg": 17.487071210865068,
+        "relative_intensity": 0.3706167074705626
+      },
+      {
+        "l": 4,
+        "two_theta_deg": 23.3877364171463,
+        "relative_intensity": 0.3110059630732019
+      },
+      {
+        "l": 5,
+        "two_theta_deg": 29.3520436048368,
+        "relative_intensity": 0.3067085793426857
+      },
+      {
+        "l": 6,
+        "two_theta_deg": 35.39887963711827,
+        "relative_intensity": 76.43447993266665
+      },
+      {
+        "l": 7,
+        "two_theta_deg": 41.54942852810703,
+        "relative_intensity": 0.1516039046843583
+      },
+      {
+        "l": 8,
+        "two_theta_deg": 47.82800333089918,
+        "relative_intensity": 0.08000284436338684
+      },
+      {
+        "l": 9,
+        "two_theta_deg": 54.26317533002629,
+        "relative_intensity": 0.03237866944823906
+      },
+      {
+        "l": 10,
+        "two_theta_deg": 60.889364637717456,
+        "relative_intensity": 0.014388952424339161
+      },
+      {
+        "l": 11,
+        "two_theta_deg": 67.74916833535409,
+        "relative_intensity": 0.016528937163209415
+      },
+      {
+        "l": 12,
+        "two_theta_deg": 74.89691507152835,
+        "relative_intensity": 2.9673861625809543
+      },
+      {
+        "l": 13,
+        "two_theta_deg": 82.40436460810773,
+        "relative_intensity": 0.0029709200450249826
+      }
+    ],
+    "alternate/coherent": [
+      {
+        "l": 1,
+        "two_theta_deg": 5.820134718963875,
+        "relative_intensity": 0.8297277435400355
+      },
+      {
+        "l": 2,
+        "two_theta_deg": 11.655351516196351,
+        "relative_intensity": 0.5555894547660717
+      },
+      {
+        "l": 3,
+        "two_theta_deg": 17.521087908119767,
+        "relative_intensity": 0.36872973003203646
+      },
+      {
+        "l": 4,
+        "two_theta_deg": 23.433515927949806,
+        "relative_intensity": 0.3112358529897097
+      },
+      {
+        "l": 5,
+        "two_theta_deg": 29.409971634310136,
+        "relative_intensity": 0.31100201224436
+      },
+      {
+        "l": 6,
+        "two_theta_deg": 35.46946885015136,
+        "relative_intensity": 76.56086142757972
+      },
+      {
+        "l": 7,
+        "two_theta_deg": 41.63334348009424,
+        "relative_intensity": 0.15331421066125275
+      },
+      {
+        "l": 8,
+        "two_theta_deg": 47.92609610243322,
+        "relative_intensity": 0.0807022034365887
+      },
+      {
+        "l": 9,
+        "two_theta_deg": 54.37653687940182,
+        "relative_intensity": 0.03251049990342578
+      },
+      {
+        "l": 10,
+        "two_theta_deg": 61.01940021065006,
+        "relative_intensity": 0.01475696736674877
+      },
+      {
+        "l": 11,
+        "two_theta_deg": 67.8977113509055,
+        "relative_intensity": 0.018446423401479225
+      },
+      {
+        "l": 12,
+        "two_theta_deg": 75.06640568008447,
+        "relative_intensity": 2.949106915249482
+      },
+      {
+        "l": 13,
+        "two_theta_deg": 82.59814355384036,
+        "relative_intensity": 0.003172462482451977
+      }
+    ],
+    "lead/coherent": [
+      {
+        "l": 1,
+        "two_theta_deg": 5.818873205946251,
+        "relative_intensity": 1.848296228962652
+      },
+      {
+        "l": 2,
+        "two_theta_deg": 11.652818655477569,
+        "relative_intensity": 0.560631127382047
+      },
+      {
+        "l": 3,
+        "two_theta_deg": 17.517263642270535,
+        "relative_intensity": 0.0044446316784647055
+      },
+      {
+        "l": 4,
+        "two_theta_deg": 23.428369164303493,
+        "relative_intensity": 0.3056642295384071
+      },
+      {
+        "l": 5,
+        "two_theta_deg": 29.403458929026932,
+        "relative_intensity": 0.6864125192505521
+      },
+      {
+        "l": 6,
+        "two_theta_deg": 35.46153245285876,
+        "relative_intensity": 74.44971644779511
+      },
+      {
+        "l": 7,
+        "two_theta_deg": 41.623908519559315,
+        "relative_intensity": 0.3415910746940078
+      },
+      {
+        "l": 8,
+        "two_theta_deg": 47.915066562625576,
+        "relative_intensity": 0.08075306472391938
+      },
+      {
+        "l": 9,
+        "two_theta_deg": 54.36378979837498,
+        "relative_intensity": 0.0010235434629884293
+      },
+      {
+        "l": 10,
+        "two_theta_deg": 61.00477715760916,
+        "relative_intensity": 0.012150751959339172
+      },
+      {
+        "l": 11,
+        "two_theta_deg": 67.8810055469099,
+        "relative_intensity": 0.02245126829342712
+      },
+      {
+        "l": 12,
+        "two_theta_deg": 75.04734178999384,
+        "relative_intensity": 3.1048581468769045
+      },
+      {
+        "l": 13,
+        "two_theta_deg": 82.57634439762644,
+        "relative_intensity": 0.008445413685764324
+      }
+    ],
+    "peer/coherent": [
+      {
+        "l": 1,
+        "two_theta_deg": 5.821188343850525,
+        "relative_intensity": 2.1632681799352205
+      },
+      {
+        "l": 2,
+        "two_theta_deg": 11.657466983262019,
+        "relative_intensity": 0.6644816279059467
+      },
+      {
+        "l": 3,
+        "two_theta_deg": 17.524281976323095,
+        "relative_intensity": 0.006004431411642945
+      },
+      {
+        "l": 4,
+        "two_theta_deg": 23.4378145770747,
+        "relative_intensity": 0.40355245838407183
+      },
+      {
+        "l": 5,
+        "two_theta_deg": 29.415411164986406,
+        "relative_intensity": 0.7711887669328913
+      },
+      {
+        "l": 6,
+        "two_theta_deg": 35.476097518456726,
+        "relative_intensity": 74.54059313645114
+      },
+      {
+        "l": 7,
+        "two_theta_deg": 41.64122385035726,
+        "relative_intensity": 0.4094429511927809
+      },
+      {
+        "l": 8,
+        "two_theta_deg": 47.93530841153045,
+        "relative_intensity": 0.08551253061615546
+      },
+      {
+        "l": 9,
+        "two_theta_deg": 54.387183887352926,
+        "relative_intensity": 0.005025102839563616
+      },
+      {
+        "l": 10,
+        "two_theta_deg": 61.031614327862165,
+        "relative_intensity": 0.027140249104262954
+      },
+      {
+        "l": 11,
+        "two_theta_deg": 67.91166540990511,
+        "relative_intensity": 0.020397118970627834
+      },
+      {
+        "l": 12,
+        "two_theta_deg": 75.0823298396652,
+        "relative_intensity": 3.098967352805504
+      },
+      {
+        "l": 13,
+        "two_theta_deg": 82.61635315133381,
+        "relative_intensity": 0.012253066563885818
+      }
+    ],
+    "aln/relax": [
+      {
+        "l": 2,
+        "two_theta_deg": 35.7304272555736,
+        "relative_intensity": 61.9306462879208
+      },
+      {
+        "l": 4,
+        "two_theta_deg": 75.69437893875772,
+        "relative_intensity": 2.157760020729119
+      }
+    ],
+    "sic/relax": [
+      {
+        "l": 4,
+        "two_theta_deg": 35.420468230134304,
+        "relative_intensity": 66.57256523957209
+      },
+      {
+        "l": 8,
+        "two_theta_deg": 74.948734224276,
+        "relative_intensity": 3.361728788407209
+      }
+    ]
+  }
+}

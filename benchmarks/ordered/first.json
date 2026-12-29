@@ -1,0 +1,2230 @@
+{
+  "run": {
+    "run_id": "13579fa80cd64ffa",
+    "status": "completed",
+    "settings": {
+      "calculator": "chgnet",
+      "device": "cpu",
+      "elastic": true,
+      "eos": true,
+      "fixed": [],
+      "fmax": 0.03,
+      "optimizer": "BFGS",
+      "relax_ions": true,
+      "steps": 80,
+      "stress_tol": 0.2,
+      "variable_cell": true,
+      "volume_points": 9,
+      "volume_span": 0.05
+    },
+    "inputs": [
+      "c0430e356779df4f00f7",
+      "7fe51c9c7d8d2561f04a",
+      "9b0662544bd79d4081cc",
+      "c5ee38319353d51d63ca",
+      "32f2e0fc15570f4dc4bd",
+      "ce876615eba18f5ee395",
+      "560b5b326acf6fe9c894",
+      "6933970d2ff9e044ca0b",
+      "e67ff8e3eceb00073d33",
+      "8862ad729468ac799c5f",
+      "0bf4d7cd07351407f209"
+    ],
+    "summary": {
+      "attempted": 11,
+      "converged": 11,
+      "corroborated": 0,
+      "count": 11,
+      "fits": 11,
+      "front": 10,
+      "hits": 10,
+      "levels": {
+        "EOS": 11
+      },
+      "status_counts": {
+        "converged": 11
+      },
+      "unique_compositions": 5,
+      "verified": 0
+    },
+    "scope": "Hits use density and bulk only. Novelty refers only to the frozen registry. Check audit_result for built-in prototype matches and compare_applications for stiffness.",
+    "results": [
+      {
+        "id": "8954a4b984d4456b",
+        "name": "MgAl2O4-spinel",
+        "material_id": "c0430e356779df4f00f7",
+        "relaxed_id": "5c3a7189fa23db552b41",
+        "formula": "MgAl2O4",
+        "status": "converged",
+        "density": 3.464939471312739,
+        "bulk_modulus": 173.26918198646135,
+        "uncertainty": 0.5846766679986501,
+        "novelty": "Unmatched in local library",
+        "step": 5,
+        "cache_hit": false
+      },
+      {
+        "id": "58122224d5664130",
+        "name": "Mg2SiO4-forsterite",
+        "material_id": "7fe51c9c7d8d2561f04a",
+        "relaxed_id": "925152226f9270540192",
+        "formula": "Mg2SiO4",
+        "status": "converged",
+        "density": 3.1091907981685973,
+        "bulk_modulus": 109.46153570448142,
+        "uncertainty": 0.51504516898801,
+        "novelty": "Unmatched in local library",
+        "step": 37,
+        "cache_hit": false
+      },
+      {
+        "id": "45493835b77a4abd",
+        "name": "Al2O3-corundum",
+        "material_id": "9b0662544bd79d4081cc",
+        "relaxed_id": "98c5995390ea65bb62f6",
+        "formula": "Al2O3",
+        "status": "converged",
+        "density": 3.8604173592651776,
+        "bulk_modulus": 217.62057542600718,
+        "uncertainty": 1.45435887057954,
+        "novelty": "Known local structure",
+        "step": 6,
+        "cache_hit": false
+      },
+      {
+        "id": "a06d51bb1a974150",
+        "name": "spinel · pair 1",
+        "material_id": "c5ee38319353d51d63ca",
+        "relaxed_id": "73948b15d09cc656f069",
+        "formula": "Mg3Al2SiO8",
+        "status": "converged",
+        "density": 3.409340827553432,
+        "bulk_modulus": 154.74918844120347,
+        "uncertainty": 1.6580134069082817,
+        "novelty": "Unmatched in local library",
+        "step": 25,
+        "cache_hit": false
+      },
+      {
+        "id": "8b6a1eb2d606418e",
+        "name": "spinel · pair 2",
+        "material_id": "32f2e0fc15570f4dc4bd",
+        "relaxed_id": "cb9dd5abc08c10f21a6c",
+        "formula": "Mg3Al2SiO8",
+        "status": "converged",
+        "density": 3.3792680318456934,
+        "bulk_modulus": 138.23218165280002,
+        "uncertainty": 1.8999350589479889,
+        "novelty": "Unmatched in local library",
+        "step": 30,
+        "cache_hit": false
+      },
+      {
+        "id": "32d4f43ebbd14f08",
+        "name": "olivine · pair 1",
+        "material_id": "ce876615eba18f5ee395",
+        "relaxed_id": "e3e2f09799d9214605de",
+        "formula": "Mg7Al2Si3O16",
+        "status": "converged",
+        "density": 3.131346791267382,
+        "bulk_modulus": 110.01909177323752,
+        "uncertainty": 0.18869891996735078,
+        "novelty": "Unmatched in local library",
+        "step": 44,
+        "cache_hit": false
+      },
+      {
+        "id": "10f522ee5e684907",
+        "name": "olivine · pair 2",
+        "material_id": "560b5b326acf6fe9c894",
+        "relaxed_id": "95cefe09fe6702cfd2a2",
+        "formula": "Mg7Al2Si3O16",
+        "status": "converged",
+        "density": 3.1495249735403053,
+        "bulk_modulus": 112.55976908669328,
+        "uncertainty": 0.219035444308048,
+        "novelty": "Unmatched in local library",
+        "step": 42,
+        "cache_hit": false
+      },
+      {
+        "id": "74c78552b4084cab",
+        "name": "olivine · pair 3",
+        "material_id": "6933970d2ff9e044ca0b",
+        "relaxed_id": "d1f92dbd62ba26870dc7",
+        "formula": "Mg7Al2Si3O16",
+        "status": "converged",
+        "density": 3.1751276735158935,
+        "bulk_modulus": 114.07999374151645,
+        "uncertainty": 0.2548738722654491,
+        "novelty": "Unmatched in local library",
+        "step": 41,
+        "cache_hit": false
+      },
+      {
+        "id": "181f84794e094b36",
+        "name": "olivine · pair 4",
+        "material_id": "e67ff8e3eceb00073d33",
+        "relaxed_id": "21a57dd8d7b9ad0f9784",
+        "formula": "Mg7Al2Si3O16",
+        "status": "converged",
+        "density": 3.185594438193488,
+        "bulk_modulus": 116.01521458836903,
+        "uncertainty": 0.18149473297513907,
+        "novelty": "Unmatched in local library",
+        "step": 45,
+        "cache_hit": false
+      },
+      {
+        "id": "df7c796ee7794600",
+        "name": "olivine · pair 5",
+        "material_id": "8862ad729468ac799c5f",
+        "relaxed_id": "7c8799f451e36096276a",
+        "formula": "Mg7Al2Si3O16",
+        "status": "converged",
+        "density": 3.1713959391801256,
+        "bulk_modulus": 113.92761407098034,
+        "uncertainty": 0.5606721525209508,
+        "novelty": "Unmatched in local library",
+        "step": 42,
+        "cache_hit": false
+      },
+      {
+        "id": "c6f256e87b8c45a7",
+        "name": "olivine · pair 6",
+        "material_id": "0bf4d7cd07351407f209",
+        "relaxed_id": "71fabe07ddae54a36131",
+        "formula": "Mg7Al2Si3O16",
+        "status": "converged",
+        "density": 3.1715340326649675,
+        "bulk_modulus": 114.29910921967192,
+        "uncertainty": 0.04168781607143046,
+        "novelty": "Unmatched in local library",
+        "step": 47,
+        "cache_hit": false
+      }
+    ]
+  },
+  "primary": {
+    "run_id": "13579fa80cd64ffa",
+    "method": "chgnet",
+    "summary": {
+      "trials": 8,
+      "compared": 8,
+      "positive_gap": 8,
+      "lighter_than_best": {
+        "beam": [],
+        "axial": []
+      }
+    },
+    "rows": [
+      {
+        "id": "8954a4b984d4456b",
+        "material_id": "c0430e356779df4f00f7",
+        "name": "MgAl2O4-spinel",
+        "formula": "MgAl2O4",
+        "role": "control",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.486978258405413,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.464939471312739,
+          "young_gpa": 257.8972983006723,
+          "beam": 4.6347652692617505,
+          "axial": 74.43053491579882
+        }
+      },
+      {
+        "id": "58122224d5664130",
+        "material_id": "7fe51c9c7d8d2561f04a",
+        "name": "Mg2SiO4-forsterite",
+        "formula": "Mg2SiO4",
+        "role": "control",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.248441423688616,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.1091907981685973,
+          "young_gpa": 241.82673444476598,
+          "beam": 5.0015519254183705,
+          "axial": 77.77802976491789
+        }
+      },
+      {
+        "id": "45493835b77a4abd",
+        "material_id": "9b0662544bd79d4081cc",
+        "name": "Al2O3-corundum",
+        "formula": "Al2O3",
+        "role": "control",
+        "status": "converged",
+        "primary_bulk_density_hit": false,
+        "energy_ev_atom": -7.862161254882812,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.8604173592651776,
+          "young_gpa": 340.4336880990703,
+          "beam": 4.779494927483729,
+          "axial": 88.18572097703735
+        }
+      },
+      {
+        "id": "a06d51bb1a974150",
+        "material_id": "c5ee38319353d51d63ca",
+        "name": "spinel · pair 1",
+        "formula": "Mg3Al2SiO8",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.293371473039899,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.409340827553432,
+          "young_gpa": 260.5274142055449,
+          "beam": 4.734305676041969,
+          "axial": 76.41577283797153
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 74.33836800711546,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.5
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.5
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -15.402511421329557
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -5.644887923667574
+          }
+        }
+      },
+      {
+        "id": "8b6a1eb2d606418e",
+        "material_id": "32f2e0fc15570f4dc4bd",
+        "name": "spinel · pair 2",
+        "formula": "Mg3Al2SiO8",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.238481794084821,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.3792680318456934,
+          "young_gpa": 260.5406857464643,
+          "beam": 4.776558885044517,
+          "axial": 77.09973973392155
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 129.2280469621936,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.5
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.5
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -14.378753133764866
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -4.710358351873567
+          }
+        }
+      },
+      {
+        "id": "32d4f43ebbd14f08",
+        "material_id": "ce876615eba18f5ee395",
+        "name": "olivine · pair 1",
+        "formula": "Mg7Al2Si3O16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.254730224609375,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.131346791267382,
+          "young_gpa": 240.99839940074253,
+          "beam": 4.957650550758799,
+          "axial": 76.96317765660213
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 53.34540775844232,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.25000000000000017
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.75
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -14.581704734838885
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -0.8855278162526403
+          }
+        }
+      },
+      {
+        "id": "10f522ee5e684907",
+        "material_id": "560b5b326acf6fe9c894",
+        "name": "olivine · pair 2",
+        "formula": "Mg7Al2Si3O16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.278149741036551,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.1495249735403053,
+          "young_gpa": 242.01925025150365,
+          "beam": 4.939464849783398,
+          "axial": 76.84309611282606
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 29.925891331266108,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.25000000000000017
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.75
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -14.7607598313807
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -1.256959559853832
+          }
+        }
+      },
+      {
+        "id": "74c78552b4084cab",
+        "material_id": "6933970d2ff9e044ca0b",
+        "name": "olivine · pair 3",
+        "formula": "Mg7Al2Si3O16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.270467485700335,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.1751276735158935,
+          "young_gpa": 239.51305756053148,
+          "beam": 4.874200661130184,
+          "axial": 75.43415011570639
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 37.608146667482245,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.25000000000000017
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.75
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -16.904241436765275
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -2.6127620330398615
+          }
+        }
+      },
+      {
+        "id": "181f84794e094b36",
+        "material_id": "e67ff8e3eceb00073d33",
+        "name": "olivine · pair 4",
+        "formula": "Mg7Al2Si3O16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.271439688546317,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.185594438193488,
+          "young_gpa": 246.80677764277274,
+          "beam": 4.93160241378514,
+          "axial": 77.47589419534957
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 36.63594382150048,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.25000000000000017
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.75
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -13.823431007693522
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -1.4183931664422555
+          }
+        }
+      },
+      {
+        "id": "df7c796ee7794600",
+        "material_id": "8862ad729468ac799c5f",
+        "name": "olivine · pair 5",
+        "formula": "Mg7Al2Si3O16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.259327479771206,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.1713959391801256,
+          "young_gpa": 241.42253303460143,
+          "beam": 4.899349657762938,
+          "axial": 76.12500541228995
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 48.74815259661158,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.25000000000000017
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.75
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -15.843303392133823
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -2.0860374293452333
+          }
+        }
+      },
+      {
+        "id": "c6f256e87b8c45a7",
+        "material_id": "0bf4d7cd07351407f209",
+        "name": "olivine · pair 6",
+        "formula": "Mg7Al2Si3O16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.253346034458706,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.1715340326649675,
+          "young_gpa": 245.48681185595223,
+          "beam": 4.940201996378041,
+          "axial": 77.40317755621726
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 54.72959790911158,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.25000000000000017
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.75
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -13.930362759318026
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -1.2418506183615508
+          }
+        }
+      }
+    ],
+    "interpretation": [
+      "Higher index is better. Positive savings mean lower mass than the best supplied control at equal stiffness.",
+      "Fixed length, free area for axial E/ρ or geometrically similar beam sections for bending √E/ρ.",
+      "Clamped-ion Voigt-Reuss-Hill isotropic estimates only. Strength, toughness, defects and temperature untested.",
+      "Positive reaction gap means a lower-energy balanced control mixture at model 0 K. This is not a full hull.",
+      "Missing controls or rejected tensors withhold comparisons. Local library misses do not establish novelty."
+    ]
+  },
+  "audits": {
+    "8954a4b984d4456b": {
+      "id": "8954a4b984d4456b",
+      "run_id": "13579fa80cd64ffa",
+      "formula": "MgAl2O4",
+      "space_group": "Fd-3m",
+      "input": {
+        "name": "MgAl2O4-spinel",
+        "id": "c0430e356779df4f00f7",
+        "parent_id": null,
+        "info": {
+          "methodology": "normal spinel, estimated starting geometry",
+          "mutation": {},
+          "parent": [
+            "9005513",
+            "9009678"
+          ],
+          "source": "Element",
+          "source_id": "MgAl2O4-spinel",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "5c3a7189fa23db552b41",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [
+        "MgAl2O4-spinel"
+      ],
+      "prototype_matches": [
+        "MgAl2O4-spinel"
+      ],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Matches a built-in geometry",
+      "phase": {
+        "reason": "No compatible competing entries in the starting registry",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.464939471312739,
+        "young_gpa": 257.8972983006723,
+        "beam": 4.6347652692617505,
+        "axial": 74.43053491579882
+      },
+      "bulk_gpa": 173.26918198646135,
+      "fit_sensitivity_gpa": 0.5846766679986501,
+      "warnings": [
+        "Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)",
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": [
+        {
+          "method": "MACE-MP-0 small",
+          "status": "converged",
+          "summary": "converged · 315.3326170105191 GPa clamped Young's modulus. Shared MPtrj data.",
+          "matches": true,
+          "bulk": null,
+          "young_gpa": 315.3326170105191
+        }
+      ]
+    },
+    "58122224d5664130": {
+      "id": "58122224d5664130",
+      "run_id": "13579fa80cd64ffa",
+      "formula": "Mg2SiO4",
+      "space_group": "Pnma",
+      "input": {
+        "name": "Mg2SiO4-forsterite",
+        "id": "7fe51c9c7d8d2561f04a",
+        "parent_id": null,
+        "info": {
+          "methodology": "Theoretical forsterite, Baur (1972), axes b,c,a",
+          "sha256": "41beb45bc87cb831edd6d7da1c6cacceaabfb39a7466a7df8df1f57ffbd0c376",
+          "source": "COD",
+          "source_id": "9000267",
+          "version": "291269"
+        }
+      },
+      "relaxed_id": "925152226f9270540192",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [
+        "Mg2SiO4-forsterite"
+      ],
+      "prototype_matches": [
+        "Mg2SiO4-forsterite"
+      ],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Matches a built-in geometry",
+      "phase": {
+        "reason": "No compatible competing entries in the starting registry",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.1091907981685973,
+        "young_gpa": 241.82673444476598,
+        "beam": 5.0015519254183705,
+        "axial": 77.77802976491789
+      },
+      "bulk_gpa": 109.46153570448142,
+      "fit_sensitivity_gpa": 0.51504516898801,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": [
+        {
+          "method": "MACE-MP-0 small",
+          "status": "converged",
+          "summary": "converged · 269.0908203587799 GPa clamped Young's modulus. Shared MPtrj data.",
+          "matches": true,
+          "bulk": null,
+          "young_gpa": 269.0908203587799
+        }
+      ]
+    },
+    "45493835b77a4abd": {
+      "id": "45493835b77a4abd",
+      "run_id": "13579fa80cd64ffa",
+      "formula": "Al2O3",
+      "space_group": "R-3c",
+      "input": {
+        "name": "Al2O3-corundum",
+        "id": "9b0662544bd79d4081cc",
+        "parent_id": null,
+        "info": {
+          "doi": "10.1063/1.324598",
+          "methodology": "Reconstructed ordered crystal from tabulated crystallography",
+          "reference": {
+            "a": 4.7607,
+            "c": 12.9947,
+            "conditions": "0.001 kbar, Finger & Hazen (1978), ruby represented as Al2O3 in COD",
+            "density": 3.983,
+            "doi": "10.1063/1.324598"
+          },
+          "sha256": "4b6b50d0e4b16ba6169b957c75f41d8505211a990e3e4844d8575f4eb9664597",
+          "source": "COD",
+          "source_id": "9009678",
+          "version": "291735"
+        }
+      },
+      "relaxed_id": "98c5995390ea65bb62f6",
+      "original_library_size": 12,
+      "original_assessment": "Known local structure",
+      "original_matches": [
+        "50e9c7721db679fbe99f",
+        "c0c557fb9da33c687e4d",
+        "9b0662544bd79d4081cc"
+      ],
+      "prototype_count": 27,
+      "same_composition_prototypes": [
+        "Al2O3-corundum"
+      ],
+      "prototype_matches": [
+        "Al2O3-corundum"
+      ],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 1,
+        "example_ids": [
+          "wbm-1-38022"
+        ],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Matches a built-in geometry",
+      "phase": {
+        "reason": "No compatible competing entries in the starting registry",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.8604173592651776,
+        "young_gpa": 340.4336880990703,
+        "beam": 4.779494927483729,
+        "axial": 88.18572097703735
+      },
+      "bulk_gpa": 217.62057542600718,
+      "fit_sensitivity_gpa": 1.45435887057954,
+      "warnings": [],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": [
+        {
+          "method": "MACE-MP-0 small",
+          "status": "converged",
+          "summary": "converged · 401.666007378849 GPa clamped Young's modulus. Shared MPtrj data.",
+          "matches": true,
+          "bulk": null,
+          "young_gpa": 401.666007378849
+        }
+      ]
+    },
+    "a06d51bb1a974150": {
+      "id": "a06d51bb1a974150",
+      "run_id": "13579fa80cd64ffa",
+      "formula": "Mg3Al2SiO8",
+      "space_group": "C2/m",
+      "input": {
+        "name": "spinel · pair 1",
+        "id": "c5ee38319353d51d63ca",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              1,
+              1,
+              1
+            ],
+            "sites": {
+              "2": "Mg",
+              "3": "Si"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "73948b15d09cc656f069",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible competing entries in the starting registry",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.409340827553432,
+        "young_gpa": 260.5274142055449,
+        "beam": 4.734305676041969,
+        "axial": 76.41577283797153
+      },
+      "bulk_gpa": 154.74918844120347,
+      "fit_sensitivity_gpa": 1.6580134069082817,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": [
+        {
+          "method": "MACE-MP-0 small",
+          "status": "converged",
+          "summary": "converged · 313.15715457220085 GPa clamped Young's modulus. Shared MPtrj data.",
+          "matches": true,
+          "bulk": null,
+          "young_gpa": 313.15715457220085
+        }
+      ]
+    },
+    "8b6a1eb2d606418e": {
+      "id": "8b6a1eb2d606418e",
+      "run_id": "13579fa80cd64ffa",
+      "formula": "Mg3Al2SiO8",
+      "space_group": "Imm2",
+      "input": {
+        "name": "spinel · pair 2",
+        "id": "32f2e0fc15570f4dc4bd",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              1,
+              1,
+              1
+            ],
+            "sites": {
+              "0": "Si",
+              "2": "Mg",
+              "3": "Mg"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "cb9dd5abc08c10f21a6c",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible competing entries in the starting registry",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.3792680318456934,
+        "young_gpa": 260.5406857464643,
+        "beam": 4.776558885044517,
+        "axial": 77.09973973392155
+      },
+      "bulk_gpa": 138.23218165280002,
+      "fit_sensitivity_gpa": 1.8999350589479889,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": [
+        {
+          "method": "MACE-MP-0 small",
+          "status": "converged",
+          "summary": "converged · 298.4221394606708 GPa clamped Young's modulus. Shared MPtrj data.",
+          "matches": true,
+          "bulk": null,
+          "young_gpa": 298.4221394606708
+        }
+      ]
+    },
+    "32d4f43ebbd14f08": {
+      "id": "32d4f43ebbd14f08",
+      "run_id": "13579fa80cd64ffa",
+      "formula": "Mg7Al2Si3O16",
+      "space_group": "P1",
+      "input": {
+        "name": "olivine · pair 1",
+        "id": "ce876615eba18f5ee395",
+        "parent_id": "7fe51c9c7d8d2561f04a",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              1,
+              1,
+              1
+            ],
+            "sites": {
+              "0": "Al",
+              "4": "Al"
+            }
+          },
+          "parent": "9000267",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "e3e2f09799d9214605de",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible competing entries in the starting registry",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.131346791267382,
+        "young_gpa": 240.99839940074253,
+        "beam": 4.957650550758799,
+        "axial": 76.96317765660213
+      },
+      "bulk_gpa": 110.01909177323752,
+      "fit_sensitivity_gpa": 0.18869891996735078,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": [
+        {
+          "method": "MACE-MP-0 small",
+          "status": "converged",
+          "summary": "converged · 263.5999859279306 GPa clamped Young's modulus. Shared MPtrj data.",
+          "matches": true,
+          "bulk": null,
+          "young_gpa": 263.5999859279306
+        }
+      ]
+    },
+    "10f522ee5e684907": {
+      "id": "10f522ee5e684907",
+      "run_id": "13579fa80cd64ffa",
+      "formula": "Mg7Al2Si3O16",
+      "space_group": "P1",
+      "input": {
+        "name": "olivine · pair 2",
+        "id": "560b5b326acf6fe9c894",
+        "parent_id": "7fe51c9c7d8d2561f04a",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              1,
+              1,
+              1
+            ],
+            "sites": {
+              "1": "Al",
+              "4": "Al"
+            }
+          },
+          "parent": "9000267",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "95cefe09fe6702cfd2a2",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible competing entries in the starting registry",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.1495249735403053,
+        "young_gpa": 242.01925025150365,
+        "beam": 4.939464849783398,
+        "axial": 76.84309611282606
+      },
+      "bulk_gpa": 112.55976908669328,
+      "fit_sensitivity_gpa": 0.219035444308048,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": [
+        {
+          "method": "MACE-MP-0 small",
+          "status": "converged",
+          "summary": "converged · 270.974300026698 GPa clamped Young's modulus. Shared MPtrj data.",
+          "matches": true,
+          "bulk": null,
+          "young_gpa": 270.974300026698
+        }
+      ]
+    },
+    "74c78552b4084cab": {
+      "id": "74c78552b4084cab",
+      "run_id": "13579fa80cd64ffa",
+      "formula": "Mg7Al2Si3O16",
+      "space_group": "Pm",
+      "input": {
+        "name": "olivine · pair 3",
+        "id": "6933970d2ff9e044ca0b",
+        "parent_id": "7fe51c9c7d8d2561f04a",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              1,
+              1,
+              1
+            ],
+            "sites": {
+              "0": "Al",
+              "8": "Al"
+            }
+          },
+          "parent": "9000267",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "d1f92dbd62ba26870dc7",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible competing entries in the starting registry",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.1751276735158935,
+        "young_gpa": 239.51305756053148,
+        "beam": 4.874200661130184,
+        "axial": 75.43415011570639
+      },
+      "bulk_gpa": 114.07999374151645,
+      "fit_sensitivity_gpa": 0.2548738722654491,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": [
+        {
+          "method": "MACE-MP-0 small",
+          "status": "converged",
+          "summary": "converged · 273.83833716322266 GPa clamped Young's modulus. Shared MPtrj data.",
+          "matches": true,
+          "bulk": null,
+          "young_gpa": 273.83833716322266
+        }
+      ]
+    },
+    "181f84794e094b36": {
+      "id": "181f84794e094b36",
+      "run_id": "13579fa80cd64ffa",
+      "formula": "Mg7Al2Si3O16",
+      "space_group": "Pm",
+      "input": {
+        "name": "olivine · pair 4",
+        "id": "e67ff8e3eceb00073d33",
+        "parent_id": "7fe51c9c7d8d2561f04a",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              1,
+              1,
+              1
+            ],
+            "sites": {
+              "1": "Al",
+              "8": "Al"
+            }
+          },
+          "parent": "9000267",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "21a57dd8d7b9ad0f9784",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible competing entries in the starting registry",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.185594438193488,
+        "young_gpa": 246.80677764277274,
+        "beam": 4.93160241378514,
+        "axial": 77.47589419534957
+      },
+      "bulk_gpa": 116.01521458836903,
+      "fit_sensitivity_gpa": 0.18149473297513907,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": [
+        {
+          "method": "MACE-MP-0 small",
+          "status": "converged",
+          "summary": "converged · 275.0503690386045 GPa clamped Young's modulus. Shared MPtrj data.",
+          "matches": true,
+          "bulk": null,
+          "young_gpa": 275.0503690386045
+        }
+      ]
+    },
+    "df7c796ee7794600": {
+      "id": "df7c796ee7794600",
+      "run_id": "13579fa80cd64ffa",
+      "formula": "Mg7Al2Si3O16",
+      "space_group": "Pm",
+      "input": {
+        "name": "olivine · pair 5",
+        "id": "8862ad729468ac799c5f",
+        "parent_id": "7fe51c9c7d8d2561f04a",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              1,
+              1,
+              1
+            ],
+            "sites": {
+              "2": "Al",
+              "8": "Al"
+            }
+          },
+          "parent": "9000267",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "7c8799f451e36096276a",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible competing entries in the starting registry",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.1713959391801256,
+        "young_gpa": 241.42253303460143,
+        "beam": 4.899349657762938,
+        "axial": 76.12500541228995
+      },
+      "bulk_gpa": 113.92761407098034,
+      "fit_sensitivity_gpa": 0.5606721525209508,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": [
+        {
+          "method": "MACE-MP-0 small",
+          "status": "converged",
+          "summary": "converged · 272.2234078326121 GPa clamped Young's modulus. Shared MPtrj data.",
+          "matches": true,
+          "bulk": null,
+          "young_gpa": 272.2234078326121
+        }
+      ]
+    },
+    "c6f256e87b8c45a7": {
+      "id": "c6f256e87b8c45a7",
+      "run_id": "13579fa80cd64ffa",
+      "formula": "Mg7Al2Si3O16",
+      "space_group": "Pm",
+      "input": {
+        "name": "olivine · pair 6",
+        "id": "0bf4d7cd07351407f209",
+        "parent_id": "7fe51c9c7d8d2561f04a",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              1,
+              1,
+              1
+            ],
+            "sites": {
+              "3": "Al",
+              "8": "Al"
+            }
+          },
+          "parent": "9000267",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "71fabe07ddae54a36131",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible competing entries in the starting registry",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.1715340326649675,
+        "young_gpa": 245.48681185595223,
+        "beam": 4.940201996378041,
+        "axial": 77.40317755621726
+      },
+      "bulk_gpa": 114.29910921967192,
+      "fit_sensitivity_gpa": 0.04168781607143046,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": [
+        {
+          "method": "MACE-MP-0 small",
+          "status": "converged",
+          "summary": "converged · 270.194411281516 GPa clamped Young's modulus. Shared MPtrj data.",
+          "matches": true,
+          "bulk": null,
+          "young_gpa": 270.194411281516
+        }
+      ]
+    }
+  },
+  "diffraction": {
+    "a06d51bb1a974150": {
+      "result_id": "a06d51bb1a974150",
+      "controls": [
+        "8954a4b984d4456b",
+        "58122224d5664130"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [
+        {
+          "two_theta_deg": 63.47807509365215,
+          "relative_intensity": 31.346994018124626,
+          "nearest_control_deg": 64.09483847790688,
+          "nearest_control_id": "58122224d5664130"
+        }
+      ],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "8b6a1eb2d606418e": {
+      "result_id": "8b6a1eb2d606418e",
+      "controls": [
+        "8954a4b984d4456b",
+        "58122224d5664130"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [
+        {
+          "two_theta_deg": 21.568109704153613,
+          "relative_intensity": 17.415150570323956,
+          "nearest_control_deg": 22.58459584171651,
+          "nearest_control_id": "58122224d5664130"
+        }
+      ],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "32d4f43ebbd14f08": {
+      "result_id": "32d4f43ebbd14f08",
+      "controls": [
+        "8954a4b984d4456b",
+        "58122224d5664130"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "10f522ee5e684907": {
+      "result_id": "10f522ee5e684907",
+      "controls": [
+        "8954a4b984d4456b",
+        "58122224d5664130"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "74c78552b4084cab": {
+      "result_id": "74c78552b4084cab",
+      "controls": [
+        "8954a4b984d4456b",
+        "58122224d5664130"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "181f84794e094b36": {
+      "result_id": "181f84794e094b36",
+      "controls": [
+        "8954a4b984d4456b",
+        "58122224d5664130"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [
+        {
+          "two_theta_deg": 79.24238633414593,
+          "relative_intensity": 10.723112683257707,
+          "nearest_control_deg": 79.88442567554276,
+          "nearest_control_id": "58122224d5664130"
+        }
+      ],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "df7c796ee7794600": {
+      "result_id": "df7c796ee7794600",
+      "controls": [
+        "8954a4b984d4456b",
+        "58122224d5664130"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [
+        {
+          "two_theta_deg": 79.35652173041414,
+          "relative_intensity": 10.727218058529083,
+          "nearest_control_deg": 79.88442567554276,
+          "nearest_control_id": "58122224d5664130"
+        },
+        {
+          "two_theta_deg": 46.65568652215753,
+          "relative_intensity": 6.65653587607905,
+          "nearest_control_deg": 46.11175275110578,
+          "nearest_control_id": "58122224d5664130"
+        }
+      ],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "c6f256e87b8c45a7": {
+      "result_id": "c6f256e87b8c45a7",
+      "controls": [
+        "8954a4b984d4456b",
+        "58122224d5664130"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [
+        {
+          "two_theta_deg": 46.65297758044255,
+          "relative_intensity": 6.51773973215944,
+          "nearest_control_deg": 46.11175275110578,
+          "nearest_control_id": "58122224d5664130"
+        }
+      ],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    }
+  },
+  "mace": {
+    "run_id": "13579fa80cd64ffa",
+    "method": "MACE-MP-0 small",
+    "summary": {
+      "trials": 8,
+      "compared": 8,
+      "positive_gap": 8,
+      "lighter_than_best": {
+        "beam": [],
+        "axial": []
+      }
+    },
+    "rows": [
+      {
+        "id": "8954a4b984d4456b",
+        "material_id": "c0430e356779df4f00f7",
+        "name": "MgAl2O4-spinel",
+        "formula": "MgAl2O4",
+        "role": "control",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.108082175517416,
+        "method": "mace MACE-MP-0 small · bb26c4afef1f",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.466103545499358,
+          "young_gpa": 315.3326170105191,
+          "beam": 5.12321893059493,
+          "axial": 90.97610987991688
+        }
+      },
+      {
+        "id": "58122224d5664130",
+        "material_id": "7fe51c9c7d8d2561f04a",
+        "name": "Mg2SiO4-forsterite",
+        "formula": "Mg2SiO4",
+        "role": "control",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -6.881827385383574,
+        "method": "mace MACE-MP-0 small · bb26c4afef1f",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.1114999952354983,
+          "young_gpa": 269.0908203587799,
+          "beam": 5.272051411159645,
+          "axial": 86.48266777143716
+        }
+      },
+      {
+        "id": "45493835b77a4abd",
+        "material_id": "9b0662544bd79d4081cc",
+        "name": "Al2O3-corundum",
+        "formula": "Al2O3",
+        "role": "control",
+        "status": "converged",
+        "primary_bulk_density_hit": false,
+        "energy_ev_atom": -7.479174934154258,
+        "method": "mace MACE-MP-0 small · bb26c4afef1f",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.8697820503979052,
+          "young_gpa": 401.666007378849,
+          "beam": 5.179001464448,
+          "axial": 103.79551151661066
+        }
+      },
+      {
+        "id": "a06d51bb1a974150",
+        "material_id": "c5ee38319353d51d63ca",
+        "name": "spinel · pair 1",
+        "formula": "Mg3Al2SiO8",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -6.91854230981518,
+        "method": "mace MACE-MP-0 small · bb26c4afef1f",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.4068647666535137,
+          "young_gpa": 313.15715457220085,
+          "beam": 5.194290973803644,
+          "axial": 91.91945557610379
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 76.41247063531509,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.5
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.5
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -12.920067755051278
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -1.4970366070782504
+          }
+        }
+      },
+      {
+        "id": "8b6a1eb2d606418e",
+        "material_id": "32f2e0fc15570f4dc4bd",
+        "name": "spinel · pair 2",
+        "formula": "Mg3Al2SiO8",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -6.832629528531257,
+        "method": "mace MACE-MP-0 small · bb26c4afef1f",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.399010626868053,
+          "young_gpa": 298.4221394606708,
+          "beam": 5.082331599447251,
+          "axial": 87.79676565343533
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 162.3252519192384,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.5
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.5
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -18.222477495729162
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -3.73292863718353
+          }
+        }
+      },
+      {
+        "id": "32d4f43ebbd14f08",
+        "material_id": "ce876615eba18f5ee395",
+        "name": "olivine · pair 1",
+        "formula": "Mg7Al2Si3O16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -6.8729101097535095,
+        "method": "mace MACE-MP-0 small · bb26c4afef1f",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.113297500744661,
+          "young_gpa": 263.5999859279306,
+          "beam": 5.214973049261145,
+          "axial": 84.66906418833435
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 65.48097316352664,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.25000000000000017
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.75
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -22.589652444642883
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -1.0945092402076195
+          }
+        }
+      },
+      {
+        "id": "10f522ee5e684907",
+        "material_id": "560b5b326acf6fe9c894",
+        "name": "olivine · pair 2",
+        "formula": "Mg7Al2Si3O16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -6.9035036084549715,
+        "method": "mace MACE-MP-0 small · bb26c4afef1f",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.1492599183428776,
+          "young_gpa": 270.974300026698,
+          "beam": 5.227036656348739,
+          "axial": 86.04380300540043
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 34.88747446206464,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.25000000000000017
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.75
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -20.63101338058717
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -0.8611907237388916
+          }
+        }
+      },
+      {
+        "id": "74c78552b4084cab",
+        "material_id": "6933970d2ff9e044ca0b",
+        "name": "olivine · pair 3",
+        "formula": "Mg7Al2Si3O16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -6.894002678341133,
+        "method": "mace MACE-MP-0 small · bb26c4afef1f",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.1741087682521893,
+          "young_gpa": 273.83833716322266,
+          "beam": 5.2134512836158144,
+          "axial": 86.27251211495523
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 44.388404575903095,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.25000000000000017
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.75
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -20.31121961338811
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -1.1240179366016623
+          }
+        }
+      },
+      {
+        "id": "181f84794e094b36",
+        "material_id": "e67ff8e3eceb00073d33",
+        "name": "olivine · pair 4",
+        "formula": "Mg7Al2Si3O16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -6.894628816545797,
+        "method": "mace MACE-MP-0 small · bb26c4afef1f",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.1829442694777037,
+          "young_gpa": 275.0503690386045,
+          "beam": 5.210472179778276,
+          "axial": 86.4138187011795
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 43.76226637123892,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.25000000000000017
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.75
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -20.114482934190605
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -1.1818359115390198
+          }
+        }
+      },
+      {
+        "id": "df7c796ee7794600",
+        "material_id": "8862ad729468ac799c5f",
+        "name": "olivine · pair 5",
+        "formula": "Mg7Al2Si3O16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -6.878861064215877,
+        "method": "mace MACE-MP-0 small · bb26c4afef1f",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.170642814628397,
+          "young_gpa": 272.2234078326121,
+          "beam": 5.203737892185524,
+          "axial": 85.85748182565844
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 59.53001870115937,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.25000000000000017
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.75
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -20.892797353848614
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -1.3127778606356832
+          }
+        }
+      },
+      {
+        "id": "c6f256e87b8c45a7",
+        "material_id": "0bf4d7cd07351407f209",
+        "name": "olivine · pair 6",
+        "formula": "Mg7Al2Si3O16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -6.870084560715986,
+        "method": "mace MACE-MP-0 small · bb26c4afef1f",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.168496714256192,
+          "young_gpa": 270.194411281516,
+          "beam": 5.187820247245342,
+          "axial": 85.27526952002677
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 68.30652220105016,
+          "products": [
+            {
+              "id": "8954a4b984d4456b",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.25000000000000017
+            },
+            {
+              "id": "58122224d5664130",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.75
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "45493835b77a4abd",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -21.71818641069723
+          },
+          "beam": {
+            "control_id": "58122224d5664130",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -1.6236330462496174
+          }
+        }
+      }
+    ],
+    "interpretation": [
+      "Higher index is better. Positive savings mean lower mass than the best supplied control at equal stiffness.",
+      "Fixed length, free area for axial E/ρ or geometrically similar beam sections for bending √E/ρ.",
+      "Clamped-ion Voigt-Reuss-Hill isotropic estimates only. Strength, toughness, defects and temperature untested.",
+      "Positive reaction gap means a lower-energy balanced control mixture at model 0 K. This is not a full hull.",
+      "Missing controls or rejected tensors withhold comparisons. Local library misses do not establish novelty."
+    ]
+  }
+}

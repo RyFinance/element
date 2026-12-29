@@ -1,0 +1,200 @@
+{
+  "architecture": "arm64",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "python": "3.11.15 (main, Jun  2 2026, 22:36:57) [Clang 22.1.3 ]",
+  "logical_cores": 10,
+  "memory_bytes": 17179869184,
+  "available_bytes": 3295215616,
+  "mps": true,
+  "software": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.1",
+    "ase": "3.28.0",
+    "torch": "2.10.0",
+    "pymatgen": "2025.10.7",
+    "chgnet": "0.4.2"
+  },
+  "calculators": {
+    "chgnet": {
+      "name": "chgnet",
+      "version": "0.4.2",
+      "device": "cpu",
+      "hardware": [
+        "cpu",
+        "mps"
+      ],
+      "elements": [
+        "Al",
+        "Mg",
+        "Si",
+        "O"
+      ],
+      "domain": "small ordered periodic solids",
+      "units": {
+        "energy": "eV/cell",
+        "energy_per_atom": "eV/atom",
+        "positions": "\u00c5",
+        "forces": "eV/\u00c5",
+        "stress": "GPa",
+        "volume": "\u00c5\u00b3",
+        "bulk_modulus": "GPa",
+        "magmoms": "\u03bcB/site"
+      },
+      "computations": [
+        "energy",
+        "forces",
+        "stress",
+        "relaxation",
+        "eos",
+        "elastic",
+        "magmoms"
+      ],
+      "software": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.1",
+        "ase": "3.28.0",
+        "torch": "2.10.0",
+        "pymatgen": "2025.10.7",
+        "chgnet": "0.4.2"
+      },
+      "kernel": "element.physics/1",
+      "uncertainty": "uncalibrated",
+      "kind": "ML potential",
+      "checkpoint": "0.3.0",
+      "checkpoint_sha256": "d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1",
+      "training": "Materials Project MPtrj GGA/GGA+U with MP2020 corrections",
+      "limitations": "Reference crystals may overlap training. Transfer to unusual coordination is uncertain."
+    },
+    "tersoff": {
+      "name": "tersoff",
+      "version": "3.28.0",
+      "device": "cpu",
+      "hardware": [
+        "cpu"
+      ],
+      "elements": [
+        "Si"
+      ],
+      "domain": "small ordered periodic solids",
+      "units": {
+        "energy": "eV/cell",
+        "energy_per_atom": "eV/atom",
+        "positions": "\u00c5",
+        "forces": "eV/\u00c5",
+        "stress": "GPa",
+        "volume": "\u00c5\u00b3",
+        "bulk_modulus": "GPa"
+      },
+      "computations": [
+        "energy",
+        "forces",
+        "stress",
+        "relaxation",
+        "eos",
+        "elastic"
+      ],
+      "software": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.1",
+        "ase": "3.28.0",
+        "torch": "2.10.0",
+        "pymatgen": "2025.10.7",
+        "chgnet": "0.4.2"
+      },
+      "kernel": "element.physics/1",
+      "uncertainty": "uncalibrated",
+      "kind": "empirical potential",
+      "parameters": {
+        "m": 3.0,
+        "gamma": 1.0,
+        "lambda3": 1.3258,
+        "c": 4.8381,
+        "d": 2.0417,
+        "h": 0.0,
+        "n": 22.956,
+        "beta": 0.33675,
+        "lambda2": 1.3258,
+        "B": 95.373,
+        "R": 3.0,
+        "D": 0.2,
+        "lambda1": 3.2394,
+        "A": 3264.7
+      },
+      "training": "Tersoff Si, Phys. Rev. B 37, 6991 (1988)",
+      "limitations": "For elemental Si. Benchmark near the diamond structure. Short cutoff."
+    },
+    "emt": {
+      "name": "emt",
+      "version": "3.28.0",
+      "device": "cpu",
+      "hardware": [
+        "cpu"
+      ],
+      "elements": [
+        "Al"
+      ],
+      "domain": "small ordered periodic solids",
+      "units": {
+        "energy": "eV/cell",
+        "energy_per_atom": "eV/atom",
+        "positions": "\u00c5",
+        "forces": "eV/\u00c5",
+        "stress": "GPa",
+        "volume": "\u00c5\u00b3",
+        "bulk_modulus": "GPa"
+      },
+      "computations": [
+        "energy",
+        "forces",
+        "stress",
+        "relaxation",
+        "eos",
+        "elastic"
+      ],
+      "software": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.1",
+        "ase": "3.28.0",
+        "torch": "2.10.0",
+        "pymatgen": "2025.10.7",
+        "chgnet": "0.4.2"
+      },
+      "kernel": "element.physics/1",
+      "uncertainty": "uncalibrated",
+      "kind": "empirical potential",
+      "parameters": {
+        "asap_cutoff": false
+      },
+      "training": "ASE effective medium theory metal parameters",
+      "limitations": "Element uses EMT only for metallic Al."
+    }
+  },
+  "benchmark": {
+    "cpu": {
+      "method": "Three warm CHGNet single points on 2-atom diamond Si at 5.40, 5.43, 5.46 \u00c5",
+      "seconds": 0.0323903750104364,
+      "cpu_seconds": 0.03184100000000001,
+      "structures_per_second": 92.62010702356423,
+      "energies_per_atom": [
+        -5.306074619293213,
+        -5.3121795654296875,
+        -5.313826560974121
+      ],
+      "rss_bytes": 388595712,
+      "mps_allocated_bytes": null
+    },
+    "mps": {
+      "method": "Three warm CHGNet single points on 2-atom diamond Si at 5.40, 5.43, 5.46 \u00c5",
+      "seconds": 0.1809057080245111,
+      "cpu_seconds": 0.1550670000000003,
+      "structures_per_second": 16.58322466858551,
+      "energies_per_atom": [
+        -5.306074142456055,
+        -5.312178611755371,
+        -5.313826560974121
+      ],
+      "rss_bytes": 488325120,
+      "mps_allocated_bytes": 1651200
+    }
+  }
+}

@@ -1,0 +1,37 @@
+data_image0
+_chemical_formula_structural       AlNAlNAlNAlNSiCSiC
+_chemical_formula_sum              "Al4 N4 Si2 C2"
+_cell_length_a       3.112574878
+_cell_length_b       3.112574877541656
+_cell_length_c       15.20912031
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000000487118
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Al  Al1       1.0  0.0  0.0  0.001242765  1.0000
+  N   N1        1.0  0.3333333332999999  0.6666666667  0.044286570000000004  1.0000
+  Al  Al2       1.0  0.3333333332999999  0.6666666667  0.16815029630000003  1.0000
+  N   N2        1.0  0.0  0.0  0.21101342070000004  1.0000
+  Al  Al3       1.0  0.0  0.0  0.33482609850000006  1.0000
+  N   N3        1.0  0.3333333332999999  0.6666666667  0.37774165490000006  1.0000
+  Al  Al4       1.0  0.3333333332999999  0.6666666667  0.5015831896  1.0000
+  N   N4        1.0  0.0  0.0  0.5443891472  1.0000
+  Si  Si1       1.0  0.0  0.0  0.6656756128000001  1.0000
+  C   C1        1.0  0.6666666667  0.3333333333  0.7018513268000001  1.0000
+  Si  Si2       1.0  0.6666666667  0.3333333333  0.8312294929000001  1.0000
+  C   C2        1.0  0.0  0.0  0.8680104283000001  1.0000

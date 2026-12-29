@@ -1,0 +1,213 @@
+{
+  "mp": {
+    "retrieved": "2026-12-27T17:44:14.195+00:00",
+    "provider": "mp",
+    "control": {
+      "filter": "elements HAS ALL \"Al\", \"N\" AND nelements=2",
+      "url": "https://optimade.materialsproject.org/v1/structures?filter=elements+HAS+ALL+%22Al%22%2C+%22N%22+AND+nelements%3D2&page_limit=10&response_fields=chemical_formula_reduced%2Cnsites",
+      "status": 200,
+      "sha256": "d3a37b4e37a2d4a814fbbb01a119d5177ff14feeed5f52f4b4c6117b7f43f279",
+      "records": [
+        {
+          "id": "mp-1330",
+          "nsites": 2,
+          "chemical_formula_reduced": "AlN"
+        },
+        {
+          "id": "mp-1700",
+          "nsites": 2,
+          "chemical_formula_reduced": "AlN"
+        },
+        {
+          "id": "mp-661",
+          "nsites": 4,
+          "chemical_formula_reduced": "AlN"
+        },
+        {
+          "id": "mp-13178",
+          "nsites": 4,
+          "chemical_formula_reduced": "AlN"
+        }
+      ],
+      "reported_count": 4,
+      "more": false
+    },
+    "family": {
+      "filter": "elements HAS ALL \"Al\", \"C\", \"N\", \"Si\" AND nelements=4",
+      "url": "https://optimade.materialsproject.org/v1/structures?filter=elements+HAS+ALL+%22Al%22%2C+%22C%22%2C+%22N%22%2C+%22Si%22+AND+nelements%3D4&page_limit=10&response_fields=chemical_formula_reduced%2Cnsites",
+      "status": 200,
+      "sha256": "897ef6ff7741a7899db0124acfb20e41accb67e0c0a657de8b019391a40c23e4",
+      "records": [
+        {
+          "id": "mp-1227998",
+          "nsites": 4,
+          "chemical_formula_reduced": "AlCNSi"
+        },
+        {
+          "id": "mp-1228997",
+          "nsites": 18,
+          "chemical_formula_reduced": "Al9C7NSi"
+        }
+      ],
+      "reported_count": 2,
+      "more": false
+    },
+    "recovered_aln": true,
+    "matching_formulas": []
+  },
+  "cod": {
+    "retrieved": "2026-12-27T17:44:18.262+00:00",
+    "provider": "cod",
+    "control": {
+      "filter": "elements HAS ALL \"Al\", \"N\" AND nelements=2",
+      "url": "https://www.crystallography.net/cod/optimade/v1/structures?filter=elements+HAS+ALL+%22Al%22%2C+%22N%22+AND+nelements%3D2&page_limit=10&response_fields=chemical_formula_reduced%2Cnsites",
+      "status": 200,
+      "sha256": "1048a86fc622da1b1848a567d1b47f6295198d9ffe3611347f50a5de699eb698",
+      "records": [
+        {
+          "id": "1010514",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 4
+        },
+        {
+          "id": "1523095",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 8
+        },
+        {
+          "id": "1535440",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 4
+        },
+        {
+          "id": "1536047",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 8
+        },
+        {
+          "id": "7234258",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 4
+        },
+        {
+          "id": "9008860",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 4
+        },
+        {
+          "id": "9011657",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 4
+        }
+      ],
+      "reported_count": 7,
+      "more": false
+    },
+    "family": {
+      "filter": "elements HAS ALL \"Al\", \"C\", \"N\", \"Si\" AND nelements=4",
+      "url": "https://www.crystallography.net/cod/optimade/v1/structures?filter=elements+HAS+ALL+%22Al%22%2C+%22C%22%2C+%22N%22%2C+%22Si%22+AND+nelements%3D4&page_limit=10&response_fields=chemical_formula_reduced%2Cnsites",
+      "status": 200,
+      "sha256": "9df0edddc06c6a4d359a9e9c683399d1b99ff7cae553ef47fdeb3e17f1776f86",
+      "records": [],
+      "reported_count": 0,
+      "more": false
+    },
+    "recovered_aln": true,
+    "matching_formulas": []
+  },
+  "oqmd": {
+    "retrieved": "2026-12-27T17:44:28.854+00:00",
+    "provider": "oqmd",
+    "control": {
+      "filter": "elements HAS ALL \"Al\", \"N\" AND nelements=2",
+      "url": "https://oqmd.org/optimade/v1/structures?filter=elements+HAS+ALL+%22Al%22%2C+%22N%22+AND+nelements%3D2&page_limit=10&response_fields=chemical_formula_reduced%2Cnsites",
+      "status": 200,
+      "sha256": "9340892aa1da96cc8890e0def631b15a2426c42c879fffd689d3013f9bd07f8e",
+      "records": [
+        {
+          "id": "4067895",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 4
+        },
+        {
+          "id": "4082907",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 4
+        },
+        {
+          "id": "4082916",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 4
+        },
+        {
+          "id": "4379628",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 2
+        },
+        {
+          "id": "4511169",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 2
+        },
+        {
+          "id": "5492063",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 2
+        },
+        {
+          "id": "5501442",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 8
+        },
+        {
+          "id": "5568712",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 4
+        },
+        {
+          "id": "5569346",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 2
+        },
+        {
+          "id": "5572685",
+          "chemical_formula_reduced": "AlN",
+          "nsites": 4
+        }
+      ],
+      "reported_count": 53,
+      "more": true
+    },
+    "family": {
+      "filter": "elements HAS ALL \"Al\", \"C\", \"N\", \"Si\" AND nelements=4",
+      "url": "https://oqmd.org/optimade/v1/structures?filter=elements+HAS+ALL+%22Al%22%2C+%22C%22%2C+%22N%22%2C+%22Si%22+AND+nelements%3D4&page_limit=10&response_fields=chemical_formula_reduced%2Cnsites",
+      "status": 200,
+      "sha256": "9431875120347ba2b80b17ce5e1c325ae5fd4f0480877eed53bf91b02354cdc6",
+      "records": [],
+      "reported_count": 0,
+      "more": false
+    },
+    "recovered_aln": true,
+    "matching_formulas": []
+  },
+  "alexandria": {
+    "retrieved": "2026-12-27T17:44:30.201+00:00",
+    "provider": "alexandria",
+    "control": {
+      "filter": "elements HAS ALL \"Al\", \"N\" AND nelements=2",
+      "url": "https://alexandria.icams.rub.de/pbe/v1/structures?filter=elements+HAS+ALL+%22Al%22%2C+%22N%22+AND+nelements%3D2&page_limit=10&response_fields=chemical_formula_reduced%2Cnsites",
+      "status": 500,
+      "sha256": "ff3b3b3d07e869c84e0091cb78ef66379dc41dac8171a3793fdc07fca8460200",
+      "error": "500 Server Error: Internal Server Error for url: https://alexandria.icams.rub.de/pbe/v1/structures?filter=elements+HAS+ALL+%22Al%22%2C+%22N%22+AND+nelements%3D2&page_limit=10&response_fields=chemical_formula_reduced%2Cnsites"
+    },
+    "family": {
+      "filter": "elements HAS ALL \"Al\", \"C\", \"N\", \"Si\" AND nelements=4",
+      "url": "https://alexandria.icams.rub.de/pbe/v1/structures?filter=elements+HAS+ALL+%22Al%22%2C+%22C%22%2C+%22N%22%2C+%22Si%22+AND+nelements%3D4&page_limit=10&response_fields=chemical_formula_reduced%2Cnsites",
+      "status": 500,
+      "sha256": "7f46b7f0a4472b69ad1912fc04946bf421114e160861d8953626c4100a4b20b1",
+      "error": "500 Server Error: Internal Server Error for url: https://alexandria.icams.rub.de/pbe/v1/structures?filter=elements+HAS+ALL+%22Al%22%2C+%22C%22%2C+%22N%22%2C+%22Si%22+AND+nelements%3D4&page_limit=10&response_fields=chemical_formula_reduced%2Cnsites"
+    },
+    "recovered_aln": false,
+    "matching_formulas": null
+  }
+}

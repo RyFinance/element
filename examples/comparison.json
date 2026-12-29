@@ -1,0 +1,9 @@
+{
+ "policies":["random","enumerate","evolution","adaptive"],
+ "seeds":[17,73,42],
+ "budget":10,
+ "criterion":"Distinct converged nonduplicate structures with an accepted internally relaxed EOS, density <= 3.7 g/cm^3 and B - 0.5 times window/model sensitivity >= 85 GPa",
+ "promotion":"No automatic promotion. Three paired seeds are descriptive only.",
+ "hypervolume":"Union of rectangles in density (minimize) and penalized bulk (maximize) relative to (5 g/cm^3, 0 GPa)",
+ "replay":"Identical settings, candidate pool and frozen phase reference library, fresh calculations. Time-to-hit is measured from worker start including initial calculator loading where applicable."
+}

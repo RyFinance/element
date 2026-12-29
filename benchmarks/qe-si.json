@@ -1,0 +1,577 @@
+{
+  "settings": {
+    "structure": "Si-diamond.cif",
+    "pseudos": {
+      "Si": {
+        "path": "../.element/archives/Si.UPF",
+        "sha256": "8f630aadb55097e3b456a4a7c49b0aabafb5c4b8ef586ff15fe247f98361d39e",
+        "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Si.pbe-n-kjpaw_psl.1.0.0.UPF",
+        "version": "PSLibrary 1.0.0"
+      }
+    },
+    "cutoff_ry": 48.0,
+    "density_ratio": 6.0,
+    "mesh": 8,
+    "occupations": "fixed",
+    "smearing_ry": 0.01,
+    "relax": false,
+    "ionic_steps": 16,
+    "timeout_seconds": 600,
+    "energy_tolerance_mev_atom": 2,
+    "force_tolerance_ev_angstrom": 0.02
+  },
+  "pseudopotentials": {
+    "Si": {
+      "path": "../.element/archives/Si.UPF",
+      "sha256": "8f630aadb55097e3b456a4a7c49b0aabafb5c4b8ef586ff15fe247f98361d39e",
+      "source": "https://pseudopotentials.quantum-espresso.org/upf_files/Si.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "version": "PSLibrary 1.0.0",
+      "header": {
+        "generated": "Generated using \"atomic\" code by A. Dal Corso  v.6.3",
+        "author": "ADC",
+        "date": " 6Sep2018",
+        "comment": "",
+        "element": "Si",
+        "pseudo_type": "PAW",
+        "relativistic": "scalar",
+        "is_ultrasoft": "true",
+        "is_paw": "true",
+        "is_coulomb": "false",
+        "has_so": "false",
+        "has_wfc": "true",
+        "has_gipaw": "true",
+        "paw_as_gipaw": "true",
+        "core_correction": "true",
+        "functional": " SLA  PW   PBX  PBC",
+        "z_valence": "4.000000000000e0",
+        "total_psenergy": "-4.632900599929e1",
+        "wfc_cutoff": "4.374353992864e1",
+        "rho_cutoff": "1.749741597146e2",
+        "l_max": "2",
+        "l_max_rho": "4",
+        "l_local": "-1",
+        "mesh_size": "1141",
+        "number_of_wfc": "2",
+        "number_of_proj": "6"
+      },
+      "upf_version": "2.0.1"
+    }
+  },
+  "structure": {
+    "symbols": [
+      "Si",
+      "Si"
+    ],
+    "positions": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.9201131089730106,
+        1.108577820340097,
+        0.7838828942354845
+      ]
+    ],
+    "fractional": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.2499999999999999,
+        0.2500000000000001,
+        0.24999999999999994
+      ]
+    ],
+    "cell": [
+      [
+        3.840226217946021,
+        0.0,
+        0.0
+      ],
+      [
+        1.920113108973011,
+        3.3257334610202904,
+        0.0
+      ],
+      [
+        1.920113108973011,
+        1.108577820340097,
+        3.1355315769419385
+      ]
+    ],
+    "pbc": [
+      true,
+      true,
+      true
+    ],
+    "lengths": [
+      3.840226217946021,
+      3.840226217946021,
+      3.8402262179460216
+    ],
+    "angles": [
+      59.99999999999999,
+      59.99999999999999,
+      59.99999999999999
+    ],
+    "volume": 40.04565735640726,
+    "density": 2.3291534128434757,
+    "composition": {
+      "Si": 1
+    },
+    "formula": "Si",
+    "crystal_system": "cubic",
+    "space_group": "Fd-3m",
+    "space_group_number": 227,
+    "equivalent_atoms": [
+      0,
+      0
+    ],
+    "wyckoffs": [
+      "b",
+      "b"
+    ],
+    "symmetry_tolerance": 0.01,
+    "min_distance": 2.3516486827064536,
+    "n_atoms": 2,
+    "info": {
+      "source": "local import",
+      "source_id": "Si-diamond.cif#1",
+      "version": "a4832e6e2be1063d3315ec870c433d0ef1f130162ae80888e03f479901510ed7",
+      "sha256": "a4832e6e2be1063d3315ec870c433d0ef1f130162ae80888e03f479901510ed7"
+    },
+    "source": "local import",
+    "source_id": "Si-diamond.cif#1",
+    "version": "a4832e6e2be1063d3315ec870c433d0ef1f130162ae80888e03f479901510ed7",
+    "sha256": "a4832e6e2be1063d3315ec870c433d0ef1f130162ae80888e03f479901510ed7"
+  },
+  "source_sha256": "a4832e6e2be1063d3315ec870c433d0ef1f130162ae80888e03f479901510ed7",
+  "ase": "3.28.0",
+  "status": "review",
+  "method": "PBE, scalar relativistic, non-spin-polarized, zero net charge",
+  "limitations": "Local two-difference resolution check on initial geometry. No independent physical validation.",
+  "started": "2026-12-25T20:37:01.855701+00:00",
+  "stages": [
+    {
+      "name": "basis",
+      "kind": "scf",
+      "ecutwfc_ry": 48.0,
+      "k_grid": [
+        8,
+        8,
+        8
+      ],
+      "input_sha256": "cda4178609e387c16369e4eb37f1fcdb78e694dfa51acb929844bb67c47de7a5",
+      "status": "passed",
+      "energy_ev": -1271.4923264182257,
+      "energy_per_atom": -635.7461632091129,
+      "fmax": 1.0284412645143578e-05,
+      "structure": {
+        "symbols": [
+          "Si",
+          "Si"
+        ],
+        "positions": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.9201131503843243,
+            1.1085777113970197,
+            0.7838827374407297
+          ]
+        ],
+        "fractional": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.2500000035021583,
+            0.25000017670731983,
+            0.24999981628836354
+          ]
+        ],
+        "cell": [
+          [
+            3.8402263007686486,
+            0.0,
+            0.0
+          ],
+          [
+            1.9201131503843243,
+            3.3257319821231692,
+            0.0
+          ],
+          [
+            1.9201131503843243,
+            1.1085773273743897,
+            3.1355332538986995
+          ]
+        ],
+        "pbc": [
+          true,
+          true,
+          true
+        ],
+        "lengths": [
+          3.8402263007686486,
+          3.8402249578892795,
+          3.8402274655743933
+        ],
+        "angles": [
+          60.00001388949468,
+          60.00001003364052,
+          59.999988432423876
+        ],
+        "volume": 40.045661829813156,
+        "density": 2.3291531526592726,
+        "composition": {
+          "Si": 1
+        },
+        "formula": "Si",
+        "crystal_system": "cubic",
+        "space_group": "Fd-3m",
+        "space_group_number": 227,
+        "equivalent_atoms": [
+          0,
+          0
+        ],
+        "wyckoffs": [
+          "b",
+          "b"
+        ],
+        "symmetry_tolerance": 0.01,
+        "min_distance": 2.3516473388364965,
+        "n_atoms": 2,
+        "info": {}
+      },
+      "version": "7.6",
+      "output_sha256": "aef5758832bffbb8cc9ee462ef3d1b202dc861ff9cd25b0d4071409fe8a63abe",
+      "forces": [
+        [
+          0.0,
+          0.0,
+          1.0284412645143578e-05
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0284412645143578e-05
+        ]
+      ],
+      "stress_ev_a3": [
+        [
+          -0.012243631798684687,
+          0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          -0.012243631798684687,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          -0.012243631798684687
+        ]
+      ],
+      "diagnostics": [
+        "Warning: card &CELL ignored",
+        "Warning: card &FCP ignored",
+        "Warning: card &RISM ignored",
+        "file Si.UPF: wavefunction(s)  3S 3P renormalized",
+        "using ibrav=0 with symmetry is DISCOURAGED, use correct ibrav instead",
+        "Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG"
+      ]
+    },
+    {
+      "name": "cutoff",
+      "kind": "scf",
+      "ecutwfc_ry": 60.0,
+      "k_grid": [
+        8,
+        8,
+        8
+      ],
+      "input_sha256": "894d5fff803a012ed7225cf73b603dc6c8184f3ec28d0d4c5e57b050eafa4ab5",
+      "status": "passed",
+      "energy_ev": -1271.4927831613038,
+      "energy_per_atom": -635.7463915806519,
+      "fmax": 5.913537270957557e-06,
+      "structure": {
+        "symbols": [
+          "Si",
+          "Si"
+        ],
+        "positions": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.9201131503843243,
+            1.1085777113970197,
+            0.7838827374407297
+          ]
+        ],
+        "fractional": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.2500000035021583,
+            0.25000017670731983,
+            0.24999981628836354
+          ]
+        ],
+        "cell": [
+          [
+            3.8402263007686486,
+            0.0,
+            0.0
+          ],
+          [
+            1.9201131503843243,
+            3.3257319821231692,
+            0.0
+          ],
+          [
+            1.9201131503843243,
+            1.1085773273743897,
+            3.1355332538986995
+          ]
+        ],
+        "pbc": [
+          true,
+          true,
+          true
+        ],
+        "lengths": [
+          3.8402263007686486,
+          3.8402249578892795,
+          3.8402274655743933
+        ],
+        "angles": [
+          60.00001388949468,
+          60.00001003364052,
+          59.999988432423876
+        ],
+        "volume": 40.045661829813156,
+        "density": 2.3291531526592726,
+        "composition": {
+          "Si": 1
+        },
+        "formula": "Si",
+        "crystal_system": "cubic",
+        "space_group": "Fd-3m",
+        "space_group_number": 227,
+        "equivalent_atoms": [
+          0,
+          0
+        ],
+        "wyckoffs": [
+          "b",
+          "b"
+        ],
+        "symmetry_tolerance": 0.01,
+        "min_distance": 2.3516473388364965,
+        "n_atoms": 2,
+        "info": {}
+      },
+      "version": "7.6",
+      "output_sha256": "2e2cd4466c49609983ee3d27dcdba53efa1ed80c0fefed5361be912222fc9006",
+      "forces": [
+        [
+          0.0,
+          -0.0,
+          -5.913537270957557e-06
+        ],
+        [
+          0.0,
+          0.0,
+          5.913537270957557e-06
+        ]
+      ],
+      "stress_ev_a3": [
+        [
+          -0.012286785206599062,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.012286785206599062,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.012286785206599062
+        ]
+      ],
+      "change_mev_atom": 0.22837153903765284,
+      "diagnostics": [
+        "Warning: card &CELL ignored",
+        "Warning: card &FCP ignored",
+        "Warning: card &RISM ignored",
+        "file Si.UPF: wavefunction(s)  3S 3P renormalized",
+        "using ibrav=0 with symmetry is DISCOURAGED, use correct ibrav instead",
+        "Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG"
+      ]
+    },
+    {
+      "name": "mesh",
+      "kind": "scf",
+      "ecutwfc_ry": 60.0,
+      "k_grid": [
+        10,
+        10,
+        10
+      ],
+      "input_sha256": "81a2ebd879384a31da90c72259dba84aa8a89a7ddabf1538790748755610d3d5",
+      "status": "passed",
+      "energy_ev": -1271.4959524711828,
+      "energy_per_atom": -635.7479762355914,
+      "fmax": 3.933787836767419e-05,
+      "structure": {
+        "symbols": [
+          "Si",
+          "Si"
+        ],
+        "positions": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.9201131503843243,
+            1.1085777113970197,
+            0.7838827374407297
+          ]
+        ],
+        "fractional": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.2500000035021583,
+            0.25000017670731983,
+            0.24999981628836354
+          ]
+        ],
+        "cell": [
+          [
+            3.8402263007686486,
+            0.0,
+            0.0
+          ],
+          [
+            1.9201131503843243,
+            3.3257319821231692,
+            0.0
+          ],
+          [
+            1.9201131503843243,
+            1.1085773273743897,
+            3.1355332538986995
+          ]
+        ],
+        "pbc": [
+          true,
+          true,
+          true
+        ],
+        "lengths": [
+          3.8402263007686486,
+          3.8402249578892795,
+          3.8402274655743933
+        ],
+        "angles": [
+          60.00001388949468,
+          60.00001003364052,
+          59.999988432423876
+        ],
+        "volume": 40.045661829813156,
+        "density": 2.3291531526592726,
+        "composition": {
+          "Si": 1
+        },
+        "formula": "Si",
+        "crystal_system": "cubic",
+        "space_group": "Fd-3m",
+        "space_group_number": 227,
+        "equivalent_atoms": [
+          0,
+          0
+        ],
+        "wyckoffs": [
+          "b",
+          "b"
+        ],
+        "symmetry_tolerance": 0.01,
+        "min_distance": 2.3516473388364965,
+        "n_atoms": 2,
+        "info": {}
+      },
+      "version": "7.6",
+      "output_sha256": "d74e47477945e92b9c203d31044dc2fda7b0c590415f02b007f8c6bcc801776d",
+      "forces": [
+        [
+          0.0,
+          0.0,
+          -3.933787836767419e-05
+        ],
+        [
+          0.0,
+          0.0,
+          3.933787836767419e-05
+        ]
+      ],
+      "stress_ev_a3": [
+        [
+          -0.012246386271530288,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.012246386271530288,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.012244549956299889
+        ]
+      ],
+      "change_mev_atom": 1.5846549395064358,
+      "diagnostics": [
+        "Warning: card &CELL ignored",
+        "Warning: card &FCP ignored",
+        "Warning: card &RISM ignored",
+        "file Si.UPF: wavefunction(s)  3S 3P renormalized",
+        "using ibrav=0 with symmetry is DISCOURAGED, use correct ibrav instead",
+        "Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG IEEE_UNDERFLOW_FLAG"
+      ]
+    }
+  ],
+  "elapsed": 65.43750516700675,
+  "finished": "2026-12-25T20:38:07.297298+00:00",
+  "resolution_checks_passed": true,
+  "review_note": "All three SCF calculations exited normally. Floating-point exception flags in the Fortran runtime summary require investigation. Do not promote these energies."
+}

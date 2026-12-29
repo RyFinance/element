@@ -1,0 +1,60 @@
+&CONTROL
+   calculation      = 'vc-relax'
+   nstep            = 50
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = './scratch'
+   prefix           = 'element'
+   etot_conv_thr    = 1e-05
+   forc_conv_thr    = 0.00035
+   disk_io          = 'low'
+   pseudo_dir       = '../../archives'
+/
+&SYSTEM
+   ecutwfc          = 46
+   ecutrho          = 368
+   occupations      = 'fixed'
+   nspin            = 1
+   ntyp             = 2
+   nat              = 8
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 100
+   conv_thr         = 1e-08
+   mixing_beta      = 0.65
+/
+&IONS
+   ion_dynamics     = 'bfgs'
+/
+&CELL
+   cell_dynamics    = 'bfgs'
+   press            = 0.0
+   press_conv_thr   = 0.5
+   cell_dofree      = 'z'
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Si 28.085 Si.UPF
+C 12.011 C.pbe-n-kjpaw_psl.1.0.0.UPF
+
+K_POINTS automatic
+6 6 3  0 0 0
+
+CELL_PARAMETERS angstrom
+3.13250372400000 -0.00000000000000 0.00000000000000
+-1.56625186200000 2.71282780300000 0.00000000000000
+-0.00000000000000 0.00000000000000 10.12849241000000
+
+ATOMIC_POSITIONS crystal
+Si 0.0000000000 0.0000000000 1.0001620147
+C 0.3333333333 0.6666666667 0.0620371889
+Si 0.3333333333 0.6666666667 0.2501168106
+C 0.0000000000 0.0000000000 0.3126840148
+Si 0.0000000000 0.0000000000 0.5001619944
+C 0.6666666667 0.3333333333 0.5620371447
+Si 0.6666666667 0.3333333333 0.7501168183
+C 0.0000000000 0.0000000000 0.8126840037

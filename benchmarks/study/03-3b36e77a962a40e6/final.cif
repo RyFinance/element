@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Si2O4
+_chemical_formula_sum              "Si2 O4"
+_cell_length_a       4.230372801791124
+_cell_length_b       4.225434800492191
+_cell_length_c       2.6981808159310883
+_cell_angle_alpha    90.01215581429442
+_cell_angle_beta     90.03246948437862
+_cell_angle_gamma    89.97477307524409
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Si  Si1       1.0  0.9999921087807283  4.848667714842586e-05  0.9999640137100677  1.0000
+  Si  Si2       1.0  0.5000610033041054  0.49999324874862316  0.4998101449984783  1.0000
+  O   O1        1.0  0.3063176490532162  0.30544285954113665  0.00012307472590708434  1.0000
+  O   O2        1.0  0.6936986126206941  0.6945576795079493  0.9999437766380344  1.0000
+  O   O3        1.0  0.19365794061976402  0.8054216249177789  0.5001746973524827  1.0000
+  O   O4        1.0  0.8062726591327455  0.1945360988536828  0.49998428161981956  1.0000

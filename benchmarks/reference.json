@@ -1,0 +1,305 @@
+{
+  "id": "9acf2e6561574aac",
+  "rows": [
+    {
+      "name": "Si-diamond",
+      "id": "a639298d43724e2f",
+      "reference": {
+        "conditions": "Tabulated lattice parameters, conditions unspecified",
+        "a": 5.4309,
+        "bulk_modulus": 99.2,
+        "bulk_source": "https://arxiv.org/pdf/1610.00775#page=7 (Table II, experimental column, GPa)"
+      },
+      "reference_density": 2.3291534128434757,
+      "status": "converged",
+      "eos": "ok",
+      "density": 2.289897968837567,
+      "bulk_modulus": 79.32479221794577,
+      "reason": null,
+      "matches": true,
+      "reference_cell": [
+        3.840226217946021,
+        3.840226217946021,
+        3.840226217946021,
+        59.99999999999999,
+        59.99999999999999,
+        59.99999999999999
+      ],
+      "final_cell": [
+        3.8620804367325685,
+        3.8606270483577774,
+        3.8646504992040622,
+        59.98038659251741,
+        59.95013744560877,
+        60.02786929457651
+      ],
+      "volume_error_pct": 1.7142879088991148,
+      "density_error_pct": -1.6853953796879706,
+      "equivalent_cubic_a": 5.461758087904196,
+      "bulk_error_pct": -20.035491715780473,
+      "independent": "converged",
+      "independent_modulus": 97.73979949605135
+    },
+    {
+      "name": "Al-fcc",
+      "id": "96859c39d6b24d83",
+      "reference": {
+        "conditions": "Tabulated lattice parameters, conditions unspecified",
+        "a": 4.0495,
+        "bulk_modulus": 79.4,
+        "bulk_source": "https://arxiv.org/pdf/1610.00775#page=7 (Table II, experimental column, GPa)"
+      },
+      "reference_density": 2.6988055165366553,
+      "status": "converged",
+      "eos": "ok",
+      "density": 2.7204565716556712,
+      "bulk_modulus": 52.900074994798715,
+      "reason": null,
+      "matches": true,
+      "reference_cell": [
+        2.863428910414924,
+        2.863428910414924,
+        2.863428910414924,
+        59.99999999999999,
+        59.99999999999999,
+        59.99999999999999
+      ],
+      "final_cell": [
+        2.8562606845074403,
+        2.8600466152493143,
+        2.8488109825544123,
+        60.17954331282914,
+        59.87492201509761,
+        60.0554771474069
+      ],
+      "volume_error_pct": -0.7958610824593704,
+      "density_error_pct": 0.8022458449247649,
+      "equivalent_cubic_a": 4.038728575891467,
+      "bulk_error_pct": -33.375220409573416,
+      "independent": "converged",
+      "independent_modulus": 39.44345242591761
+    },
+    {
+      "name": "Mg-hcp",
+      "id": "e5a580880d8b4ef1",
+      "reference": {
+        "conditions": "Tabulated lattice parameters, conditions unspecified",
+        "a": 3.2094,
+        "c": 5.2108
+      },
+      "reference_density": 1.7365687696073373,
+      "status": "converged",
+      "eos": "ok",
+      "density": 1.763537687935841,
+      "bulk_modulus": 34.02344730286076,
+      "reason": null,
+      "matches": true,
+      "reference_cell": [
+        3.2094,
+        3.2093999999999996,
+        5.2108,
+        90.0,
+        90.0,
+        120.00000000000001
+      ],
+      "final_cell": [
+        3.211593362185038,
+        3.2037207637835188,
+        5.144770807396451,
+        89.8847145637689,
+        89.93335974600113,
+        120.15482011560388
+      ],
+      "volume_error_pct": -1.5292510340433996,
+      "density_error_pct": 1.5530003073014997
+    },
+    {
+      "name": "MgO-rocksalt",
+      "id": "21b129cd91d642f3",
+      "reference": {
+        "a": 4.2113,
+        "bulk_modulus": 165.0,
+        "bulk_source": "https://arxiv.org/pdf/1610.00775#page=7 (Table II, experimental column, GPa)",
+        "density": 3.584,
+        "doi": "10.1127/0935-1221/2001/0013/0871",
+        "conditions": "Synthetic periclase, Boiocchi et al. (2001)"
+      },
+      "reference_density": 3.5843358713017888,
+      "status": "converged",
+      "eos": "ok",
+      "density": 3.46799808948943,
+      "bulk_modulus": 129.42092779237313,
+      "reason": null,
+      "matches": true,
+      "reference_cell": [
+        2.9778387876109074,
+        2.9778387876109074,
+        2.9778387876109074,
+        59.99999999999999,
+        59.99999999999999,
+        59.99999999999999
+      ],
+      "final_cell": [
+        3.0108472310539542,
+        3.0111713902880317,
+        3.010830754405328,
+        59.990157440771455,
+        59.99988666412996,
+        59.98645953538654
+      ],
+      "volume_error_pct": 3.354609166739375,
+      "density_error_pct": -3.2457276881841524,
+      "equivalent_cubic_a": 4.25787391292064,
+      "bulk_error_pct": -21.563074065228406,
+      "independent": "unavailable",
+      "independent_modulus": null
+    },
+    {
+      "name": "SiO2-quartz",
+      "id": "d173b4a6c6c4404c",
+      "reference": {
+        "a": 4.9137,
+        "c": 5.4047,
+        "density": 2.649,
+        "doi": "10.1127/ejm/2/1/0063",
+        "conditions": "298 K, Kihara (1990)"
+      },
+      "reference_density": 2.648515156750266,
+      "status": "converged",
+      "eos": "rejected",
+      "density": 2.409601398573395,
+      "bulk_modulus": null,
+      "reason": "Residual exceeds 2.5% of energy range or model/window sensitivity exceeds 20%",
+      "matches": true,
+      "reference_cell": [
+        4.9137,
+        4.9137,
+        5.4047,
+        90.0,
+        90.0,
+        119.99999999999999
+      ],
+      "final_cell": [
+        5.091427054805773,
+        5.090509974519226,
+        5.536547084070887,
+        89.92773616863053,
+        90.08344419163743,
+        120.04409686044553
+      ],
+      "volume_error_pct": 9.915073850733979,
+      "density_error_pct": -9.020667960609996
+    },
+    {
+      "name": "Al2O3-corundum",
+      "id": "79779ef4261d4d8d",
+      "reference": {
+        "a": 4.7607,
+        "c": 12.9947,
+        "density": 3.983,
+        "doi": "10.1063/1.324598",
+        "conditions": "0.001 kbar, Finger & Hazen (1978), ruby represented as Al2O3 in COD"
+      },
+      "reference_density": 3.9828319663144827,
+      "status": "converged",
+      "eos": "ok",
+      "density": 3.8612848480583355,
+      "bulk_modulus": 217.57447639912013,
+      "reason": null,
+      "matches": true,
+      "reference_cell": [
+        5.130031639062061,
+        5.130031639062061,
+        5.130031639062061,
+        55.291432194974306,
+        55.291432194974306,
+        55.291432194974306
+      ],
+      "final_cell": [
+        5.179104416285141,
+        5.183597584477983,
+        5.181154565881506,
+        55.29894438404105,
+        55.38290302268314,
+        55.32449833765979
+      ],
+      "volume_error_pct": 3.147841276648311,
+      "density_error_pct": -3.0517762055781827
+    }
+  ],
+  "config": {
+    "budget": 9,
+    "bulk_min": 85,
+    "density_max": 3.7,
+    "density_weight": 0.45,
+    "elements": [
+      "Al",
+      "Mg",
+      "Si",
+      "O"
+    ],
+    "exclude": [],
+    "hypothesis": "Si, Al and MgO retain their cubic structures and fall within 20% of the tabulated bulk moduli.",
+    "learn_from": null,
+    "material_ids": [],
+    "max_atoms": 12,
+    "memory_gb": 6,
+    "minutes": 10.0,
+    "name": "Reference calibration \u00b7 relaxed ions",
+    "policy": "enumerate",
+    "priority": 0,
+    "prototypes": [
+      "Si-diamond",
+      "Al-fcc",
+      "Mg-hcp",
+      "MgO-rocksalt",
+      "SiO2-quartz",
+      "Al2O3-corundum",
+      "MgAl-B2",
+      "AlSi-B2",
+      "Mg3Al-L12"
+    ],
+    "question": "How do relaxed geometries and fixed-shape, internally relaxed moduli compare with documented crystals?",
+    "reuse_cache": false,
+    "seed": 17,
+    "settings": {
+      "calculator": "chgnet",
+      "device": "cpu",
+      "elastic": false,
+      "eos": true,
+      "fixed": [],
+      "fmax": 0.03,
+      "optimizer": "BFGS",
+      "relax_ions": true,
+      "steps": 80,
+      "stress_tol": 0.2,
+      "variable_cell": true,
+      "volume_points": 9,
+      "volume_span": 0.05
+    },
+    "stage": "confirmatory",
+    "stop_after_hits": null,
+    "uncertainty_penalty": 0.5,
+    "verify": true
+  },
+  "summary": {
+    "attempted": 9,
+    "converged": 9,
+    "corroborated": 0,
+    "count": 9,
+    "fits": 8,
+    "front": 6,
+    "hits": 1,
+    "levels": {
+      "EOS": 7,
+      "Relaxed": 1,
+      "Second model": 1
+    },
+    "status_counts": {
+      "converged": 9
+    },
+    "unique_compositions": 9,
+    "verified": 1
+  },
+  "limits": "Experimental conditions vary. Effective cubic a is volume-equivalent. Reference density uses tabulated lattice and natural masses. CHGNet may have seen these structures. No accuracy calibration inferred."
+}

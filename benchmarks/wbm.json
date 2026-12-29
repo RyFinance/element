@@ -1,0 +1,68 @@
+{
+  "benchmark": "Matbench Discovery, published CHGNet 0.3.0 predictions, local re-scoring",
+  "calculated_at": "2026-12-25T20:15:28.061032+00:00",
+  "version": "2026-11-19",
+  "inputs": {
+    "summary": {
+      "file_id": "71653870",
+      "sha256": "68441da399d68f0da3183c692f51b115957e8da1e2ed809fd03e8859302992a2",
+      "bytes": 12739717
+    },
+    "chgnet": {
+      "file_id": "71653801",
+      "sha256": "b46584771b4612fd6a2d7020490a0d108b62d53d38f447cc79e5bfc530183496",
+      "bytes": 1322638
+    }
+  },
+  "metrics": {
+    "full_test_set": {
+      "n": 256963,
+      "TP": 31926,
+      "FP": 29985,
+      "FN": 10762,
+      "TN": 184290,
+      "missing_preds": 2,
+      "raw_missing": 0,
+      "masked_outliers": 2,
+      "Precision": 0.5156757280612492,
+      "Recall": 0.7478916791604198,
+      "F1": 0.6104456065545559,
+      "Accuracy": 0.8414285325124629,
+      "DAF": 3.1041412600684684,
+      "MAE": 0.06109302153634209,
+      "RMSE": 0.10018814538461242,
+      "R2": 0.6906721036603176
+    },
+    "unique_prototypes": {
+      "n": 215488,
+      "TP": 24920,
+      "FP": 23801,
+      "FN": 7885,
+      "TN": 158882,
+      "missing_preds": 0,
+      "raw_missing": 0,
+      "masked_outliers": 0,
+      "Precision": 0.5114837544385378,
+      "Recall": 0.759640298734949,
+      "F1": 0.61133871402988,
+      "Accuracy": 0.8529570092070092,
+      "DAF": 3.3598113481619154,
+      "MAE": 0.06349110483182357,
+      "RMSE": 0.10265550187507665,
+      "R2": 0.6897533972944838
+    }
+  },
+  "definition": "https://github.com/janosh/matbench-discovery/blob/90a993954fb5ddc1417ac6b8f9aebeae200d5d8b/matbench_discovery/metrics/discovery.py",
+  "source": "Riebesell et al., https://doi.org/10.1038/s42256-025-01055-1, files via Matbench Discovery",
+  "protocol": "Fixed MP2020 DFT hull, stable at ≤0 eV/atom, 1 µeV rounding, >5 eV/atom formation errors masked. Missing predictions count as unstable and are excluded from regression.",
+  "units": "MAE and RMSE in eV/atom, DAF is precision divided by subset prevalence.",
+  "limits": "No local inference on WBM. Full chemistry extends beyond this workstation's search domain. MPtrj training may overlap MP references. Prototype filtering does not prove independence.",
+  "original_inference_cost": null,
+  "rescoring_seconds": 0.7110239579924382,
+  "environment": {
+    "python": "3.11.15",
+    "machine": "arm64",
+    "numpy": "2.3.5",
+    "pandas": "3.1.2"
+  }
+}

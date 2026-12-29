@@ -1,0 +1,27 @@
+data_image0
+_chemical_formula_structural       MgO
+_chemical_formula_sum              "Mg1 O1"
+_cell_length_a       3.011203243813903
+_cell_length_b       3.0106609033024805
+_cell_length_c       3.0108945617664706
+_cell_angle_alpha    59.888803244141556
+_cell_angle_beta     59.96535104050886
+_cell_angle_gamma    60.07725638176182
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Mg  Mg1       1.0  0.00046063460940548226  0.9994306425363253  2.6012360797936677e-05  1.0000
+  O   O1        1.0  0.49954014308694655  0.500569158183505  0.4999731016363437  1.0000

@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Al₅SiCN₅ · axial speed and low-frequency checks</title>
+<style>
+body{margin:0;color:var(--foreground,#26333c);font:14px/1.47 var(--font-sans,system-ui);font-variant-numeric:tabular-nums}
+main{--accent:var(--chart-2,#08766f);--warn:var(--chart-5,#b54928);--faint:var(--border,#ccd2d7)}
+h2{font-size:17px;letter-spacing:-.35px;margin:0}p{margin:4px 0 10px}small, .sub{font-size:12px;color:var(--muted-foreground,#616e7b)}
+nav{display:flex;gap:6px;margin:12px 0}button{cursor:pointer;background:none;border:1px solid var(--faint);color:inherit;font:inherit;font-size:12px;padding:5px 12px;border-radius:var(--radius,6px)}
+button[aria-pressed=true]{background:var(--secondary,#ecf0f1);border-color:currentColor;font-weight:600}
+.row{display:grid;grid-template-columns:104px minmax(80px,1fr) 95px;gap:12px;align-items:center;min-height:32px}
+.track{height:10px;background:var(--secondary,#e9edf1);border-radius:2px;position:relative}
+.track i{display:block;height:100%;border-radius:2px;position:absolute;background:var(--accent)}
+.track .base{background:var(--muted-foreground,#79828a)}
+.track .minus{background:var(--warn)}
+.track b{height:22px;position:absolute;top:-6px;left:84.2105%;border-left:1px solid currentColor}
+.data{text-align:right;font-weight:550}
+section{padding:12px 0;border-top:1px solid var(--faint)}.headline{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:3px}.gain{font-weight:600;color:var(--accent);font-size:19px}
+@media(max-width:450px){.row{grid-template-columns:86px 1fr 83px;gap:5px;font-size:12px}.gain{font-size:16px}h2{font-size:15px}button{padding:5px 8px}}
+</style></head><body><main>
+<nav aria-label="DFPT grid"><button aria-pressed="true">Finer grid · 2×2×4</button><button aria-pressed="false">Original grid · 2×2×2</button></nav>
+<div aria-live="polite" id="plot"></div>
+<p class="sub">The vibration check covers 205 directions at four distances from Γ. Negative frequencies indicate possible instability. Both corrections use the same DFPT data.</p>
+</main><script>
+const series=[[10.790896018135372, 11.346267342567891, 5.146665517850901, -11.2271, 1.743], [10.91397001577975, 11.720553229839926, 7.390374106709041, -11.2271, 1.7426]];
+const buttons=[...document.querySelectorAll("button")];
+function bar(label,v,range,zero,kind,unit,n){
+  const start=100*(Math.min(v,0)-zero)/range;
+  return '<div class="row"><span>'+label+'</span><div class="track"><i class="'+kind+'" style="width:'+100*Math.abs(v)/range+'%;left:'+start+'%"></i>'+(zero?'<b></b>':'')+'</div><span class="data">'+v.toFixed(n).replace('-','−')+' '+unit+'</span></div>'
+}
+function draw(i){
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ const [ref,mat,gain,minimum,corrected]=series[i];
+ document.getElementById('plot').innerHTML='<section><div class="headline"><h2>Longitudinal sound speed</h2><span class="gain">+'+gain.toFixed(2)+'%</span></div><p class="sub">Along the stacking direction · relaxed crystals</p>'+
+ bar('AlN',ref,12,0,'base','km/s',3)+bar('Al₅SiCN₅',mat,12,0,'','km/s',3)+
+ '</section><section><h2>Lowest frequency near Γ</h2><p class="sub">Al₅SiCN₅ · the vertical line marks zero</p>'+
+ bar('Translations',minimum,19,-16,'minus','cm⁻¹',2)+bar('All sum rules',corrected,19,-16,'','cm⁻¹',2)+
+ '</section>';
+}
+buttons.forEach((b,j)=>b.onclick=()=>draw(j));draw(0)
+</script></body></html>

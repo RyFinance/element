@@ -1,0 +1,13 @@
+[project]
+name = "element-mace-verification"
+version = "0.1.0"
+description = "Optional CPU-only MACE-MP cross-check in a separate environment"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "mace-torch>=0.3.13,<0.4",
+  "torch==2.10.0", "numpy==2.3.5", "scipy==1.17.1", "ase==3.28.0",
+  "matplotlib==3.10.9", "scikit-learn==1.8.0", "pandas==3.1.2",
+  "pymatgen==2025.10.7", "spglib==2.8.0", "psutil>=6", "requests>=2.32"
+]
+[tool.uv]
+environments = ["sys_platform == 'darwin' and platform_machine == 'arm64'"]

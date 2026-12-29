@@ -1,0 +1,1 @@
+{"structure":"Si-diamond.cif","pseudos":{"Si":{"path":"../.element/archives/Si.UPF","version":"PSLibrary 1.0.0","sha256":"8f630aadb55097e3b456a4a7c49b0aabafb5c4b8ef586ff15fe247f98361d39e","source":"https://pseudopotentials.quantum-espresso.org/upf_files/Si.pbe-n-kjpaw_psl.1.0.0.UPF"}},"occupations":"fixed","mesh":8,"cutoff_ry":48,"density_ratio":6,"relax":false}

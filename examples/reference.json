@@ -1,0 +1,7 @@
+{
+  "name":"Reference calibration · M4",
+  "question":"How do relaxed geometries and clamped-ion moduli compare with documented crystals?",
+  "hypothesis":"Si, Al and MgO retain their cubic structures and fall within 20% of the tabulated bulk moduli.",
+  "policy":"enumerate", "budget":9,"stage":"confirmatory","seed":17,"minutes":10,"reuse_cache":false,
+  "prototypes":["Si-diamond","Al-fcc","Mg-hcp","MgO-rocksalt","SiO2-quartz","Al2O3-corundum","MgAl-B2","AlSi-B2","Mg3Al-L12"]
+}

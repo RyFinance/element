@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Element · PBE acoustic test</title>
+<style>
+body{margin:0;font:14px/1.45 var(--font-sans,system-ui);font-variant-numeric:tabular-nums;color:var(--foreground,#1d262b)}
+main{max-width:840px;margin:auto}h2{font-size:18px;letter-spacing:-.4px;margin:0 0 2px}
+p{margin:0 0 10px}.muted,small{color:var(--muted-foreground,#737a85);font-size:12px}
+nav{display:flex;gap:6px;margin-bottom:12px}button{background:none;color:inherit;border:1px solid var(--border,#ccd1d7);border-radius:var(--radius,5px);padding:5px 12px;font:inherit;font-size:12px;cursor:pointer}
+button[aria-pressed=true]{background:var(--secondary,#e3e8f0);border-color:currentColor;font-weight:600}
+.row{display:grid;grid-template-columns:122px 1fr 1fr;align-items:center;gap:18px;border-top:1px solid var(--border,#ddd);padding:13px 0}
+.label{font-weight:600}.label span{display:block;font:11px var(--font-mono,monospace);margin-top:3px}
+.track{height:8px;position:relative;background:var(--secondary,#e9edf1);border-radius:3px;margin-top:8px}
+.bar{height:8px;border-radius:3px;background:var(--chart-2,#007d79)}
+.miss{background:var(--chart-4,#cb7044)}
+.mark{position:absolute;top:-4px;height:16px;border-left:1.5px dashed currentColor}
+.head{font-size:12px;padding:4px 0 8px;border:none;font-weight:550;align-items:end}
+.value{font-size:15px;font-weight:600}.metric small{font-size:11px;margin-left:7px}
+#note{font-size:13px;margin-top:9px}footer{font-size:12px}
+@media(max-width:500px){.row{grid-template-columns:97px 1fr 1fr;gap:10px}.metric small{display:block;margin:0}.label span{font-size:10px}button{padding:4px 9px}}
+</style></head><body><main>
+<h2>Which ordered layer clears both targets?</h2>
+<p class="muted">Each method uses its own relaxed AlN reference. Dashed lines mark the cutoffs.</p>
+<nav><button aria-pressed="true">DFT · PBE</button><button aria-pressed="false">CHGNet</button><button aria-pressed="false">MACE</button></nav>
+<div class="row head"><div>Structure</div><div>Speed gain<br><small>≥ 2%</small></div><div>Basal mismatch<br><small>≤ 0.5%</small></div></div>
+<section id="rows" aria-live="polite"></section>
+<p id="note"></p>
+<footer class="muted">Static, periodic calculations under review. Small mismatch margins are sensitive to numerical settings. No experimental measurements.</footer>
+</main><script>
+const data=[{"formula": "Al₅SiCN₅", "code": "ABABAC-AAAASA", "models": [[4.287931283389623, 0.37359185983907306], [4.184264688613548, 0.2805930274148549], [7.935450058985638, 0.4768314842073629]], "km": 11.368834513380905, "excess": 25.810456788690317, "layer": 4.863015496276968}, {"formula": "Al₂SiCN₂", "code": "ABABAC-AAAASS", "models": [[5.61710569220506, 0.4911990123694254], [4.521453162392808, 0.41077391370639704], [10.074620943225266, 0.6361954850549134]], "km": 11.594153254957213, "excess": 30.392870838738872, "layer": 3.7028102028490606}, {"formula": "Al₂SiCN₂", "code": "ABABAC-SAAAAS", "models": [[0.2587820191538581, 0.5032753297156911], [5.232721746369373, 0.40557985543893116], [9.98497311597475, 0.6247308535002216]], "km": 11.584710654662887, "excess": 28.73945046468407, "layer": 3.6183517551633626}], buttons=[...document.querySelectorAll("button")];
+function bar(v,max,threshold,ok,places){
+ return '<div class="metric"><span class="value">'+v.toFixed(places)+'%</span><small>'+(ok?'within target':'outside')+'</small><div class="track"><div class="bar '+(ok?'':'miss')+'" style="width:'+100*v/max+'%"></div><span class="mark" style="left:'+100*threshold/max+'%"></span></div></div>'
+}
+function draw(idx){
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===idx));
+ let m=[2,0,1][idx];
+ document.querySelector('#rows').innerHTML=data.map(d=>{
+ const [v,s]=d.models[m];
+ return '<div class="row"><div class="label">'+d.formula+'<span class="muted">'+d.code+'</span></div>'+bar(v,12,2,v>=2,2)+bar(s,.75,.5,s<=.5,3)+'</div>'
+ }).join('');
+ document.querySelector('#note').textContent=idx===0?'The Al₅SiCN₅ cell is '+data[0].layer.toFixed(2)+'% faster than an ideal series model of separate AlN and SiC layers. Its energy is '+data[0].excess.toFixed(1)+' meV/atom above the binary mixture at the relaxation settings.':'These are earlier machine-learning estimates. The two Al₂SiCN₂ cells have the same composition with different layer placements.';
+}
+buttons.forEach((b,i)=>b.onclick=()=>draw(i));draw(0);
+</script></body></html>

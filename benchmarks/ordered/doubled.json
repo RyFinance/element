@@ -1,0 +1,2779 @@
+{
+  "run": {
+    "run_id": "28cc432d1f7844d3",
+    "status": "completed",
+    "settings": {
+      "calculator": "chgnet",
+      "device": "cpu",
+      "elastic": true,
+      "eos": true,
+      "fixed": [],
+      "fmax": 0.03,
+      "optimizer": "BFGS",
+      "relax_ions": true,
+      "steps": 80,
+      "stress_tol": 0.2,
+      "variable_cell": true,
+      "volume_points": 9,
+      "volume_span": 0.05
+    },
+    "inputs": [
+      "c0430e356779df4f00f7",
+      "7fe51c9c7d8d2561f04a",
+      "9b0662544bd79d4081cc",
+      "aec2fa55f87321bdcb2e",
+      "b3a4a96619e80718ea48",
+      "8fc66eaae0e8a6238935",
+      "466c6ede7ce71680b69d",
+      "deb1a99dbbd00098ec56",
+      "710a9581d4f8e5eddd1c",
+      "46e62543b17692a3683b",
+      "cbed588c8c5571b36f42",
+      "4e55cd85772b8e977e5e",
+      "18b8d0692a272b9667a0",
+      "da6510d05de94b5837f1",
+      "2f9ae431881508ee6ffe",
+      "3af5169d09886b6de356",
+      "fbb1a814167fceca71ff",
+      "e748e0d90b356e8044c7"
+    ],
+    "summary": {
+      "attempted": 18,
+      "converged": 18,
+      "corroborated": 0,
+      "count": 18,
+      "fits": 18,
+      "front": 10,
+      "hits": 17,
+      "levels": {
+        "EOS": 18
+      },
+      "status_counts": {
+        "converged": 18
+      },
+      "unique_compositions": 4,
+      "verified": 0
+    },
+    "scope": "Hits use density and bulk only. Novelty refers only to the frozen registry. Check audit_result for built-in prototype matches and compare_applications for stiffness.",
+    "results": [
+      {
+        "id": "e9f7273cfca547ff",
+        "name": "MgAl2O4-spinel",
+        "material_id": "c0430e356779df4f00f7",
+        "relaxed_id": "465553697ffef6fd5342",
+        "formula": "MgAl2O4",
+        "status": "converged",
+        "density": 3.464939471312739,
+        "bulk_modulus": 173.26918198646135,
+        "uncertainty": 0.5846766679986501,
+        "novelty": "Unmatched in local library",
+        "step": 5,
+        "cache_hit": true
+      },
+      {
+        "id": "c5c33e1ef6b44b62",
+        "name": "Mg2SiO4-forsterite",
+        "material_id": "7fe51c9c7d8d2561f04a",
+        "relaxed_id": "be2f99ab7ce400b964f5",
+        "formula": "Mg2SiO4",
+        "status": "converged",
+        "density": 3.1091907981685973,
+        "bulk_modulus": 109.46153570448142,
+        "uncertainty": 0.51504516898801,
+        "novelty": "Unmatched in local library",
+        "step": 37,
+        "cache_hit": false
+      },
+      {
+        "id": "70a66db396ac43c7",
+        "name": "Al2O3-corundum",
+        "material_id": "9b0662544bd79d4081cc",
+        "relaxed_id": "35c3dfa46d09d3137130",
+        "formula": "Al2O3",
+        "status": "converged",
+        "density": 3.8604173592651776,
+        "bulk_modulus": 217.62057542600718,
+        "uncertainty": 1.45435887057954,
+        "novelty": "Known local structure",
+        "step": 6,
+        "cache_hit": true
+      },
+      {
+        "id": "22c9da2400684537",
+        "name": "spinel_2x · pair 1",
+        "material_id": "aec2fa55f87321bdcb2e",
+        "relaxed_id": "cfa9b447fcf03c0c05d1",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.440514109524181,
+        "bulk_modulus": 166.01745226186245,
+        "uncertainty": 0.9837931061055372,
+        "novelty": "Unmatched in local library",
+        "step": 32,
+        "cache_hit": false
+      },
+      {
+        "id": "39f2889b52d24a6b",
+        "name": "spinel_2x · pair 2",
+        "material_id": "b3a4a96619e80718ea48",
+        "relaxed_id": "426e975afc6cd095c679",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.401636693689545,
+        "bulk_modulus": 145.30630906363828,
+        "uncertainty": 0.11977717776710506,
+        "novelty": "Unmatched in local library",
+        "step": 44,
+        "cache_hit": false
+      },
+      {
+        "id": "2241bec56f0c404c",
+        "name": "spinel_2x · pair 3",
+        "material_id": "8fc66eaae0e8a6238935",
+        "relaxed_id": "34ea27c07b6c9b2e2c63",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.3892837622367575,
+        "bulk_modulus": 141.09262997679684,
+        "uncertainty": 0.33864437223596155,
+        "novelty": "Unmatched in local library",
+        "step": 38,
+        "cache_hit": false
+      },
+      {
+        "id": "7e9320c932854dbf",
+        "name": "spinel_2x · pair 4",
+        "material_id": "466c6ede7ce71680b69d",
+        "relaxed_id": "832d85aab3aaec92116b",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.436239161069248,
+        "bulk_modulus": 166.3569052375854,
+        "uncertainty": 0.843193534205767,
+        "novelty": "Unmatched in local library",
+        "step": 32,
+        "cache_hit": false
+      },
+      {
+        "id": "46a6c2c27b664f90",
+        "name": "spinel_2x · pair 5",
+        "material_id": "deb1a99dbbd00098ec56",
+        "relaxed_id": "66e7db68c53e512516fb",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.4154532311389563,
+        "bulk_modulus": 152.77765677819335,
+        "uncertainty": 0.39811142597906723,
+        "novelty": "Unmatched in local library",
+        "step": 28,
+        "cache_hit": false
+      },
+      {
+        "id": "05417ad0c9724a6a",
+        "name": "spinel_2x · pair 6",
+        "material_id": "710a9581d4f8e5eddd1c",
+        "relaxed_id": "2ef559d1fc6070d61dcc",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.4082420747322777,
+        "bulk_modulus": 146.18528585021465,
+        "uncertainty": 0.32937649622320464,
+        "novelty": "Unmatched in local library",
+        "step": 48,
+        "cache_hit": false
+      },
+      {
+        "id": "a8abd315985846e2",
+        "name": "spinel_2x · pair 7",
+        "material_id": "46e62543b17692a3683b",
+        "relaxed_id": "629e23399e5b70b56556",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.3979187881192647,
+        "bulk_modulus": 145.401136383288,
+        "uncertainty": 0.941341707167453,
+        "novelty": "Unmatched in local library",
+        "step": 35,
+        "cache_hit": false
+      },
+      {
+        "id": "ff463f77a93944cd",
+        "name": "spinel_2x · pair 8",
+        "material_id": "cbed588c8c5571b36f42",
+        "relaxed_id": "3b5fd07747c5b9a82366",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.4033894830536915,
+        "bulk_modulus": 151.20209521946575,
+        "uncertainty": 1.0388633798217768,
+        "novelty": "Unmatched in local library",
+        "step": 39,
+        "cache_hit": false
+      },
+      {
+        "id": "937b52c9a7cd45d2",
+        "name": "spinel_2x · pair 9",
+        "material_id": "4e55cd85772b8e977e5e",
+        "relaxed_id": "a9e74be069e1e5981df1",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.4329518581065632,
+        "bulk_modulus": 169.65415160013904,
+        "uncertainty": 0.41890686894461737,
+        "novelty": "Unmatched in local library",
+        "step": 22,
+        "cache_hit": false
+      },
+      {
+        "id": "6d7fb935264749ca",
+        "name": "spinel_2x · pair 10",
+        "material_id": "18b8d0692a272b9667a0",
+        "relaxed_id": "7ae785e57103d157604f",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.4067606642503394,
+        "bulk_modulus": 149.801090202435,
+        "uncertainty": 0.9081057141153792,
+        "novelty": "Unmatched in local library",
+        "step": 52,
+        "cache_hit": false
+      },
+      {
+        "id": "19b23ad364bc4edf",
+        "name": "spinel_2x · pair 11",
+        "material_id": "da6510d05de94b5837f1",
+        "relaxed_id": "10042a02099cfdb73d88",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.427850926814861,
+        "bulk_modulus": 167.50033709279967,
+        "uncertainty": 0.3002734827568645,
+        "novelty": "Unmatched in local library",
+        "step": 30,
+        "cache_hit": false
+      },
+      {
+        "id": "17c51bb788654084",
+        "name": "spinel_2x · pair 12",
+        "material_id": "2f9ae431881508ee6ffe",
+        "relaxed_id": "2fd96d196e158773dc7d",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.4107525149479447,
+        "bulk_modulus": 150.1370385628167,
+        "uncertainty": 0.5934860176855921,
+        "novelty": "Unmatched in local library",
+        "step": 48,
+        "cache_hit": false
+      },
+      {
+        "id": "1f2228f10f57493a",
+        "name": "spinel_2x · pair 13",
+        "material_id": "3af5169d09886b6de356",
+        "relaxed_id": "95b69ce3c8108c92bfd6",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.4349441970155503,
+        "bulk_modulus": 166.5678610132447,
+        "uncertainty": 0.7064212282996891,
+        "novelty": "Unmatched in local library",
+        "step": 28,
+        "cache_hit": false
+      },
+      {
+        "id": "51087fed9cde4ee2",
+        "name": "spinel_2x · pair 14",
+        "material_id": "fbb1a814167fceca71ff",
+        "relaxed_id": "9ef22e47e6b7f73b2640",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.442137550738017,
+        "bulk_modulus": 165.93581042606928,
+        "uncertainty": 0.8211705860244081,
+        "novelty": "Unmatched in local library",
+        "step": 19,
+        "cache_hit": false
+      },
+      {
+        "id": "a32f2b6b53f44b9d",
+        "name": "spinel_2x · pair 15",
+        "material_id": "e748e0d90b356e8044c7",
+        "relaxed_id": "fbf71cc9ad2033f62303",
+        "formula": "Mg5Al6SiO16",
+        "status": "converged",
+        "density": 3.4027609190218215,
+        "bulk_modulus": 143.91953459726622,
+        "uncertainty": 1.563786728290637,
+        "novelty": "Unmatched in local library",
+        "step": 35,
+        "cache_hit": false
+      }
+    ]
+  },
+  "primary": {
+    "run_id": "28cc432d1f7844d3",
+    "method": "chgnet",
+    "summary": {
+      "trials": 15,
+      "compared": 15,
+      "positive_gap": 15,
+      "lighter_than_best": {
+        "beam": [],
+        "axial": []
+      }
+    },
+    "rows": [
+      {
+        "id": "e9f7273cfca547ff",
+        "material_id": "c0430e356779df4f00f7",
+        "name": "MgAl2O4-spinel",
+        "formula": "MgAl2O4",
+        "role": "control",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.486978258405413,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.464939471312739,
+          "young_gpa": 257.8972983006723,
+          "beam": 4.6347652692617505,
+          "axial": 74.43053491579882
+        }
+      },
+      {
+        "id": "c5c33e1ef6b44b62",
+        "material_id": "7fe51c9c7d8d2561f04a",
+        "name": "Mg2SiO4-forsterite",
+        "formula": "Mg2SiO4",
+        "role": "control",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.248441423688616,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.1091907981685973,
+          "young_gpa": 241.82673444476598,
+          "beam": 5.0015519254183705,
+          "axial": 77.77802976491789
+        }
+      },
+      {
+        "id": "70a66db396ac43c7",
+        "material_id": "9b0662544bd79d4081cc",
+        "name": "Al2O3-corundum",
+        "formula": "Al2O3",
+        "role": "control",
+        "status": "converged",
+        "primary_bulk_density_hit": false,
+        "energy_ev_atom": -7.862161254882812,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.8604173592651776,
+          "young_gpa": 340.4336880990703,
+          "beam": 4.779494927483729,
+          "axial": 88.18572097703735
+        }
+      },
+      {
+        "id": "22c9da2400684537",
+        "material_id": "aec2fa55f87321bdcb2e",
+        "name": "spinel_2x · pair 1",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.391927991594587,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.440514109524181,
+          "young_gpa": 256.73625489617206,
+          "beam": 4.657150337559475,
+          "axial": 74.62148002400676
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 35.41605813162718,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -18.177394697434025
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -7.395114241456402
+          }
+        }
+      },
+      {
+        "id": "39f2889b52d24a6b",
+        "material_id": "b3a4a96619e80718ea48",
+        "name": "spinel_2x · pair 2",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.368822915213449,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.401636693689545,
+          "young_gpa": 260.5124966968473,
+          "beam": 4.7448922311198904,
+          "axial": 76.58445629426859
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 58.521134512765194,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -15.148328060451298
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -5.409178581868512
+          }
+        }
+      },
+      {
+        "id": "2241bec56f0c404c",
+        "material_id": "8fc66eaae0e8a6238935",
+        "name": "spinel_2x · pair 3",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.3337249755859375,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.3892837622367575,
+          "young_gpa": 272.2395967633695,
+          "beam": 4.868192191882018,
+          "axial": 80.32363645577584
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 93.61907414027648,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -9.788008696033291
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -2.7394097907378567
+          }
+        }
+      },
+      {
+        "id": "7e9320c932854dbf",
+        "material_id": "466c6ede7ce71680b69d",
+        "name": "spinel_2x · pair 4",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.386823381696429,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.436239161069248,
+          "young_gpa": 258.2612227281271,
+          "beam": 4.676772221618701,
+          "axial": 75.15810472509848
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 40.520668029785156,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -17.333614650860653
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -6.944526874718271
+          }
+        }
+      },
+      {
+        "id": "46a6c2c27b664f90",
+        "material_id": "deb1a99dbbd00098ec56",
+        "name": "spinel_2x · pair 5",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.388912745884487,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.4154532311389563,
+          "young_gpa": 259.78988731559673,
+          "beam": 4.719139092597142,
+          "axial": 76.06307852412436
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 38.431303841726994,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -15.937617419821027
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -5.984414260309601
+          }
+        }
+      },
+      {
+        "id": "05417ad0c9724a6a",
+        "material_id": "710a9581d4f8e5eddd1c",
+        "name": "spinel_2x · pair 6",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.358207157679966,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.4082420747322777,
+          "young_gpa": 266.0553182361348,
+          "beam": 4.785810947057832,
+          "axial": 78.06233019907596
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 69.13689204624785,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -12.968343056304544
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -4.507929392680454
+          }
+        }
+      },
+      {
+        "id": "a8abd315985846e2",
+        "material_id": "46e62543b17692a3683b",
+        "name": "spinel_2x · pair 7",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.339743477957589,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.3979187881192647,
+          "young_gpa": 260.8214966491291,
+          "beam": 4.752900214373462,
+          "axial": 76.75919082029998
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 87.60057176862458,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -14.886204550394332
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -5.231578611580123
+          }
+        }
+      },
+      {
+        "id": "ff463f77a93944cd",
+        "material_id": "cbed588c8c5571b36f42",
+        "name": "spinel_2x · pair 8",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.3607313973563055,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.4033894830536915,
+          "young_gpa": 273.42594959779564,
+          "beam": 4.85856717882734,
+          "axial": 80.33930614149521
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 66.61265236990843,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -9.766595222670782
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -2.9429406104361178
+          }
+        }
+      },
+      {
+        "id": "937b52c9a7cd45d2",
+        "material_id": "4e55cd85772b8e977e5e",
+        "name": "spinel_2x · pair 9",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.376004900251116,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.4329518581065632,
+          "young_gpa": 266.2966316887371,
+          "beam": 4.75351778843106,
+          "axial": 77.57074456488661
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 51.339149475097656,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -13.684252319212288
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -5.217906990712584
+          }
+        }
+      },
+      {
+        "id": "6d7fb935264749ca",
+        "material_id": "18b8d0692a272b9667a0",
+        "name": "spinel_2x · pair 10",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.364809853690011,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.4067606642503394,
+          "young_gpa": 274.3409286167931,
+          "beam": 4.861873760353023,
+          "axial": 80.52838331017952
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 62.534196036202694,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -9.508867994236603
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -2.8729286680451604
+          }
+        }
+      },
+      {
+        "id": "19b23ad364bc4edf",
+        "material_id": "da6510d05de94b5837f1",
+        "name": "spinel_2x · pair 11",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.3741455078125,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.427850926814861,
+          "young_gpa": 272.77343998864416,
+          "beam": 4.818136655769061,
+          "axial": 79.57564252716895
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 53.19854191371398,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -10.819992370063126
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -3.8067676936828665
+          }
+        }
+      },
+      {
+        "id": "17c51bb788654084",
+        "material_id": "2f9ae431881508ee6ffe",
+        "name": "spinel_2x · pair 12",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.366350446428571,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.4107525149479447,
+          "young_gpa": 262.5183601306469,
+          "beam": 4.750394017459989,
+          "axial": 76.96787116043612
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 60.99360329764281,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -14.574717537942705
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -5.287096334225216
+          }
+        }
+      },
+      {
+        "id": "1f2228f10f57493a",
+        "material_id": "3af5169d09886b6de356",
+        "name": "spinel_2x · pair 13",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.387224469866071,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.4349441970155503,
+          "young_gpa": 265.39393096156385,
+          "beam": 4.74270167484096,
+          "axial": 77.26295268265238
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 40.11957986014281,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -14.137135477139772
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -5.457864911692778
+          }
+        }
+      },
+      {
+        "id": "51087fed9cde4ee2",
+        "material_id": "fbb1a814167fceca71ff",
+        "name": "spinel_2x · pair 14",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.391517094203404,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.442137550738017,
+          "young_gpa": 261.31245462076225,
+          "beam": 4.6962567644192825,
+          "axial": 75.91575024790485
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 35.826955522810344,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -16.162615384903113
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -6.500819190980489
+          }
+        }
+      },
+      {
+        "id": "a32f2b6b53f44b9d",
+        "material_id": "e748e0d90b356e8044c7",
+        "name": "spinel_2x · pair 15",
+        "formula": "Mg5Al6SiO16",
+        "role": "trial",
+        "status": "converged",
+        "primary_bulk_density_hit": true,
+        "energy_ev_atom": -7.367708478655134,
+        "method": "chgnet 0.3.0 · ab8b72d051dd",
+        "mechanics": {
+          "status": "screened",
+          "density_g_cm3": 3.4027609190218215,
+          "young_gpa": 268.12843903129396,
+          "beam": 4.812159389038716,
+          "axial": 78.79731941566197
+        },
+        "reaction": {
+          "status": "balanced",
+          "gap_mev_atom": 59.63557107108031,
+          "products": [
+            {
+              "id": "e9f7273cfca547ff",
+              "formula": "MgAl2O4",
+              "atom_fraction": 0.75
+            },
+            {
+              "id": "c5c33e1ef6b44b62",
+              "formula": "Mg2SiO4",
+              "atom_fraction": 0.25000000000000006
+            }
+          ]
+        },
+        "versus_best": {
+          "axial": {
+            "control_id": "70a66db396ac43c7",
+            "control_name": "Al2O3-corundum",
+            "mass_saving_pct": -11.91462048581986
+          },
+          "beam": {
+            "control_id": "c5c33e1ef6b44b62",
+            "control_name": "Mg2SiO4-forsterite",
+            "mass_saving_pct": -3.9357078822255698
+          }
+        }
+      }
+    ],
+    "interpretation": [
+      "Higher index is better. Positive savings mean lower mass than the best supplied control at equal stiffness.",
+      "Fixed length, free area for axial E/ρ or geometrically similar beam sections for bending √E/ρ.",
+      "Clamped-ion Voigt-Reuss-Hill isotropic estimates only. Strength, toughness, defects and temperature untested.",
+      "Positive reaction gap means a lower-energy balanced control mixture at model 0 K. This is not a full hull.",
+      "Missing controls or rejected tensors withhold comparisons. Local library misses do not establish novelty."
+    ]
+  },
+  "audits": {
+    "e9f7273cfca547ff": {
+      "id": "e9f7273cfca547ff",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "MgAl2O4",
+      "space_group": "Fd-3m",
+      "input": {
+        "name": "MgAl2O4-spinel",
+        "id": "c0430e356779df4f00f7",
+        "parent_id": null,
+        "info": {
+          "methodology": "normal spinel, estimated starting geometry",
+          "mutation": {},
+          "parent": [
+            "9005513",
+            "9009678"
+          ],
+          "source": "Element",
+          "source_id": "MgAl2O4-spinel",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "465553697ffef6fd5342",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [
+        "MgAl2O4-spinel"
+      ],
+      "prototype_matches": [
+        "MgAl2O4-spinel"
+      ],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Matches a built-in geometry",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.464939471312739,
+        "young_gpa": 257.8972983006723,
+        "beam": 4.6347652692617505,
+        "axial": 74.43053491579882
+      },
+      "bulk_gpa": 173.26918198646135,
+      "fit_sensitivity_gpa": 0.5846766679986501,
+      "warnings": [
+        "Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)",
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "c5c33e1ef6b44b62": {
+      "id": "c5c33e1ef6b44b62",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg2SiO4",
+      "space_group": "Pnma",
+      "input": {
+        "name": "Mg2SiO4-forsterite",
+        "id": "7fe51c9c7d8d2561f04a",
+        "parent_id": null,
+        "info": {
+          "methodology": "Theoretical forsterite, Baur (1972), axes b,c,a",
+          "sha256": "41beb45bc87cb831edd6d7da1c6cacceaabfb39a7466a7df8df1f57ffbd0c376",
+          "source": "COD",
+          "source_id": "9000267",
+          "version": "291269"
+        }
+      },
+      "relaxed_id": "be2f99ab7ce400b964f5",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [
+        "Mg2SiO4-forsterite"
+      ],
+      "prototype_matches": [
+        "Mg2SiO4-forsterite"
+      ],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Matches a built-in geometry",
+      "phase": {
+        "reason": "No compatible competing entries in the starting registry",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.1091907981685973,
+        "young_gpa": 241.82673444476598,
+        "beam": 5.0015519254183705,
+        "axial": 77.77802976491789
+      },
+      "bulk_gpa": 109.46153570448142,
+      "fit_sensitivity_gpa": 0.51504516898801,
+      "warnings": [
+        "Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\nConsider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:837.)",
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "70a66db396ac43c7": {
+      "id": "70a66db396ac43c7",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Al2O3",
+      "space_group": "R-3c",
+      "input": {
+        "name": "Al2O3-corundum",
+        "id": "9b0662544bd79d4081cc",
+        "parent_id": null,
+        "info": {
+          "doi": "10.1063/1.324598",
+          "methodology": "Reconstructed ordered crystal from tabulated crystallography",
+          "reference": {
+            "a": 4.7607,
+            "c": 12.9947,
+            "conditions": "0.001 kbar, Finger & Hazen (1978), ruby represented as Al2O3 in COD",
+            "density": 3.983,
+            "doi": "10.1063/1.324598"
+          },
+          "sha256": "4b6b50d0e4b16ba6169b957c75f41d8505211a990e3e4844d8575f4eb9664597",
+          "source": "COD",
+          "source_id": "9009678",
+          "version": "291735"
+        }
+      },
+      "relaxed_id": "35c3dfa46d09d3137130",
+      "original_library_size": 12,
+      "original_assessment": "Known local structure",
+      "original_matches": [
+        "50e9c7721db679fbe99f",
+        "c0c557fb9da33c687e4d",
+        "9b0662544bd79d4081cc"
+      ],
+      "prototype_count": 27,
+      "same_composition_prototypes": [
+        "Al2O3-corundum"
+      ],
+      "prototype_matches": [
+        "Al2O3-corundum"
+      ],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 1,
+        "example_ids": [
+          "wbm-1-38022"
+        ],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Matches a built-in geometry",
+      "phase": {
+        "reason": "No compatible competing entries in the starting registry",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.8604173592651776,
+        "young_gpa": 340.4336880990703,
+        "beam": 4.779494927483729,
+        "axial": 88.18572097703735
+      },
+      "bulk_gpa": 217.62057542600718,
+      "fit_sensitivity_gpa": 1.45435887057954,
+      "warnings": [],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "22c9da2400684537": {
+      "id": "22c9da2400684537",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "P-1",
+      "input": {
+        "name": "spinel_2x · pair 1",
+        "id": "aec2fa55f87321bdcb2e",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "2": "Mg",
+              "3": "Si"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "cfa9b447fcf03c0c05d1",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.440514109524181,
+        "young_gpa": 256.73625489617206,
+        "beam": 4.657150337559475,
+        "axial": 74.62148002400676
+      },
+      "bulk_gpa": 166.01745226186245,
+      "fit_sensitivity_gpa": 0.9837931061055372,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "39f2889b52d24a6b": {
+      "id": "39f2889b52d24a6b",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "Cm",
+      "input": {
+        "name": "spinel_2x · pair 2",
+        "id": "b3a4a96619e80718ea48",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "0": "Si",
+              "2": "Mg",
+              "3": "Mg"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "426e975afc6cd095c679",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.401636693689545,
+        "young_gpa": 260.5124966968473,
+        "beam": 4.7448922311198904,
+        "axial": 76.58445629426859
+      },
+      "bulk_gpa": 145.30630906363828,
+      "fit_sensitivity_gpa": 0.11977717776710506,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "2241bec56f0c404c": {
+      "id": "2241bec56f0c404c",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "Cm",
+      "input": {
+        "name": "spinel_2x · pair 3",
+        "id": "8fc66eaae0e8a6238935",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "14": "Si",
+              "2": "Mg",
+              "3": "Mg"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "34ea27c07b6c9b2e2c63",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.3892837622367575,
+        "young_gpa": 272.2395967633695,
+        "beam": 4.868192191882018,
+        "axial": 80.32363645577584
+      },
+      "bulk_gpa": 141.09262997679684,
+      "fit_sensitivity_gpa": 0.33864437223596155,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "7e9320c932854dbf": {
+      "id": "7e9320c932854dbf",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "Cm",
+      "input": {
+        "name": "spinel_2x · pair 4",
+        "id": "466c6ede7ce71680b69d",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "2": "Mg",
+              "4": "Si"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "832d85aab3aaec92116b",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.436239161069248,
+        "young_gpa": 258.2612227281271,
+        "beam": 4.676772221618701,
+        "axial": 75.15810472509848
+      },
+      "bulk_gpa": 166.3569052375854,
+      "fit_sensitivity_gpa": 0.843193534205767,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "46a6c2c27b664f90": {
+      "id": "46a6c2c27b664f90",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "Cm",
+      "input": {
+        "name": "spinel_2x · pair 5",
+        "id": "deb1a99dbbd00098ec56",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "0": "Si",
+              "2": "Mg",
+              "4": "Mg"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "66e7db68c53e512516fb",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.4154532311389563,
+        "young_gpa": 259.78988731559673,
+        "beam": 4.719139092597142,
+        "axial": 76.06307852412436
+      },
+      "bulk_gpa": 152.77765677819335,
+      "fit_sensitivity_gpa": 0.39811142597906723,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "05417ad0c9724a6a": {
+      "id": "05417ad0c9724a6a",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "Cm",
+      "input": {
+        "name": "spinel_2x · pair 6",
+        "id": "710a9581d4f8e5eddd1c",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "1": "Si",
+              "2": "Mg",
+              "4": "Mg"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "2ef559d1fc6070d61dcc",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.4082420747322777,
+        "young_gpa": 266.0553182361348,
+        "beam": 4.785810947057832,
+        "axial": 78.06233019907596
+      },
+      "bulk_gpa": 146.18528585021465,
+      "fit_sensitivity_gpa": 0.32937649622320464,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "a8abd315985846e2": {
+      "id": "a8abd315985846e2",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "Cm",
+      "input": {
+        "name": "spinel_2x · pair 7",
+        "id": "46e62543b17692a3683b",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "14": "Si",
+              "2": "Mg",
+              "4": "Mg"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "629e23399e5b70b56556",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.3979187881192647,
+        "young_gpa": 260.8214966491291,
+        "beam": 4.752900214373462,
+        "axial": 76.75919082029998
+      },
+      "bulk_gpa": 145.401136383288,
+      "fit_sensitivity_gpa": 0.941341707167453,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "ff463f77a93944cd": {
+      "id": "ff463f77a93944cd",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "Cm",
+      "input": {
+        "name": "spinel_2x · pair 8",
+        "id": "cbed588c8c5571b36f42",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "15": "Si",
+              "2": "Mg",
+              "4": "Mg"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "3b5fd07747c5b9a82366",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.4033894830536915,
+        "young_gpa": 273.42594959779564,
+        "beam": 4.85856717882734,
+        "axial": 80.33930614149521
+      },
+      "bulk_gpa": 151.20209521946575,
+      "fit_sensitivity_gpa": 1.0388633798217768,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "937b52c9a7cd45d2": {
+      "id": "937b52c9a7cd45d2",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "C2/m",
+      "input": {
+        "name": "spinel_2x · pair 9",
+        "id": "4e55cd85772b8e977e5e",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "16": "Si",
+              "2": "Mg"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "a9e74be069e1e5981df1",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.4329518581065632,
+        "young_gpa": 266.2966316887371,
+        "beam": 4.75351778843106,
+        "axial": 77.57074456488661
+      },
+      "bulk_gpa": 169.65415160013904,
+      "fit_sensitivity_gpa": 0.41890686894461737,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "6d7fb935264749ca": {
+      "id": "6d7fb935264749ca",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "Cm",
+      "input": {
+        "name": "spinel_2x · pair 10",
+        "id": "18b8d0692a272b9667a0",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "0": "Si",
+              "16": "Mg",
+              "2": "Mg"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "7ae785e57103d157604f",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.4067606642503394,
+        "young_gpa": 274.3409286167931,
+        "beam": 4.861873760353023,
+        "axial": 80.52838331017952
+      },
+      "bulk_gpa": 149.801090202435,
+      "fit_sensitivity_gpa": 0.9081057141153792,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "19b23ad364bc4edf": {
+      "id": "19b23ad364bc4edf",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "P-1",
+      "input": {
+        "name": "spinel_2x · pair 11",
+        "id": "da6510d05de94b5837f1",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "17": "Si",
+              "2": "Mg"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "10042a02099cfdb73d88",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.427850926814861,
+        "young_gpa": 272.77343998864416,
+        "beam": 4.818136655769061,
+        "axial": 79.57564252716895
+      },
+      "bulk_gpa": 167.50033709279967,
+      "fit_sensitivity_gpa": 0.3002734827568645,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "17c51bb788654084": {
+      "id": "17c51bb788654084",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "P1",
+      "input": {
+        "name": "spinel_2x · pair 12",
+        "id": "2f9ae431881508ee6ffe",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "0": "Si",
+              "17": "Mg",
+              "2": "Mg"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "2fd96d196e158773dc7d",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.4107525149479447,
+        "young_gpa": 262.5183601306469,
+        "beam": 4.750394017459989,
+        "axial": 76.96787116043612
+      },
+      "bulk_gpa": 150.1370385628167,
+      "fit_sensitivity_gpa": 0.5934860176855921,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "1f2228f10f57493a": {
+      "id": "1f2228f10f57493a",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "Cm",
+      "input": {
+        "name": "spinel_2x · pair 13",
+        "id": "3af5169d09886b6de356",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "2": "Si",
+              "4": "Mg"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "95b69ce3c8108c92bfd6",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.4349441970155503,
+        "young_gpa": 265.39393096156385,
+        "beam": 4.74270167484096,
+        "axial": 77.26295268265238
+      },
+      "bulk_gpa": 166.5678610132447,
+      "fit_sensitivity_gpa": 0.7064212282996891,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "51087fed9cde4ee2": {
+      "id": "51087fed9cde4ee2",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "R-3m",
+      "input": {
+        "name": "spinel_2x · pair 14",
+        "id": "fbb1a814167fceca71ff",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "18": "Si",
+              "4": "Mg"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "9ef22e47e6b7f73b2640",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.442137550738017,
+        "young_gpa": 261.31245462076225,
+        "beam": 4.6962567644192825,
+        "axial": 75.91575024790485
+      },
+      "bulk_gpa": 165.93581042606928,
+      "fit_sensitivity_gpa": 0.8211705860244081,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    },
+    "a32f2b6b53f44b9d": {
+      "id": "a32f2b6b53f44b9d",
+      "run_id": "28cc432d1f7844d3",
+      "formula": "Mg5Al6SiO16",
+      "space_group": "R3m",
+      "input": {
+        "name": "spinel_2x · pair 15",
+        "id": "e748e0d90b356e8044c7",
+        "parent_id": "c0430e356779df4f00f7",
+        "info": {
+          "methodology": "Ordered Mg + Si ↔ 2 Al, formal charge balance",
+          "mutation": {
+            "repeat": [
+              2,
+              1,
+              1
+            ],
+            "sites": {
+              "0": "Si",
+              "18": "Mg",
+              "4": "Mg"
+            }
+          },
+          "parent": "MgAl2O4-spinel",
+          "source": "Element",
+          "version": "1"
+        }
+      },
+      "relaxed_id": "fbf71cc9ad2033f62303",
+      "original_library_size": 12,
+      "original_assessment": "Unmatched in local library",
+      "original_matches": [],
+      "prototype_count": 27,
+      "same_composition_prototypes": [],
+      "prototype_matches": [],
+      "matching": {
+        "ltol": 0.1,
+        "stol": 0.15,
+        "angle_tol": 3.0,
+        "scale": true,
+        "primitive_cell": true
+      },
+      "wbm_formula": {
+        "status": "checked",
+        "count": 0,
+        "example_ids": [],
+        "scope": "Pinned WBM summary, integer formulas only. No geometry or experimental inference."
+      },
+      "conclusion": "Unresolved. Check published structures, disorder, databases and patents.",
+      "phase": {
+        "reason": "No compatible elemental reference for Al",
+        "status": "withheld"
+      },
+      "mechanics": {
+        "status": "screened",
+        "density_g_cm3": 3.4027609190218215,
+        "young_gpa": 268.12843903129396,
+        "beam": 4.812159389038716,
+        "axial": 78.79731941566197
+      },
+      "bulk_gpa": 143.91953459726622,
+      "fit_sensitivity_gpa": 1.563786728290637,
+      "warnings": [
+        "No library structure match. Model transfer has not been calibrated."
+      ],
+      "settings": {
+        "calculator": "chgnet",
+        "device": "cpu",
+        "elastic": true,
+        "eos": true,
+        "fixed": [],
+        "fmax": 0.03,
+        "optimizer": "BFGS",
+        "relax_ions": true,
+        "steps": 80,
+        "stress_tol": 0.2,
+        "variable_cell": true,
+        "volume_points": 9,
+        "volume_span": 0.05
+      },
+      "method": "chgnet 0.3.0 · ab8b72d051dd",
+      "followups": []
+    }
+  },
+  "diffraction": {
+    "22c9da2400684537": {
+      "result_id": "22c9da2400684537",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "39f2889b52d24a6b": {
+      "result_id": "39f2889b52d24a6b",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [
+        {
+          "two_theta_deg": 21.555979649264817,
+          "relative_intensity": 8.036917464724626,
+          "nearest_control_deg": 22.58459584171651,
+          "nearest_control_id": "c5c33e1ef6b44b62"
+        },
+        {
+          "two_theta_deg": 17.89864905216193,
+          "relative_intensity": 5.080799520329565,
+          "nearest_control_deg": 17.095305772505082,
+          "nearest_control_id": "c5c33e1ef6b44b62"
+        }
+      ],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "2241bec56f0c404c": {
+      "result_id": "2241bec56f0c404c",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [
+        {
+          "two_theta_deg": 17.8859392987588,
+          "relative_intensity": 8.952563245207775,
+          "nearest_control_deg": 17.095305772505082,
+          "nearest_control_id": "c5c33e1ef6b44b62"
+        },
+        {
+          "two_theta_deg": 28.12632073016389,
+          "relative_intensity": 8.206449497912738,
+          "nearest_control_deg": 29.332601514250864,
+          "nearest_control_id": "c5c33e1ef6b44b62"
+        },
+        {
+          "two_theta_deg": 21.636500564152204,
+          "relative_intensity": 7.6131291084523856,
+          "nearest_control_deg": 22.58459584171651,
+          "nearest_control_id": "c5c33e1ef6b44b62"
+        }
+      ],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "7e9320c932854dbf": {
+      "result_id": "7e9320c932854dbf",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "46a6c2c27b664f90": {
+      "result_id": "46a6c2c27b664f90",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [
+        {
+          "two_theta_deg": 17.908421046570858,
+          "relative_intensity": 5.502382025176126,
+          "nearest_control_deg": 17.095305772505082,
+          "nearest_control_id": "c5c33e1ef6b44b62"
+        }
+      ],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "05417ad0c9724a6a": {
+      "result_id": "05417ad0c9724a6a",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "a8abd315985846e2": {
+      "result_id": "a8abd315985846e2",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "ff463f77a93944cd": {
+      "result_id": "ff463f77a93944cd",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "937b52c9a7cd45d2": {
+      "result_id": "937b52c9a7cd45d2",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "6d7fb935264749ca": {
+      "result_id": "6d7fb935264749ca",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "19b23ad364bc4edf": {
+      "result_id": "19b23ad364bc4edf",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "17c51bb788654084": {
+      "result_id": "17c51bb788654084",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [
+        {
+          "two_theta_deg": 17.877667748527042,
+          "relative_intensity": 9.544501018325372,
+          "nearest_control_deg": 17.095305772505082,
+          "nearest_control_id": "c5c33e1ef6b44b62"
+        }
+      ],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "1f2228f10f57493a": {
+      "result_id": "1f2228f10f57493a",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "51087fed9cde4ee2": {
+      "result_id": "51087fed9cde4ee2",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    },
+    "a32f2b6b53f44b9d": {
+      "result_id": "a32f2b6b53f44b9d",
+      "controls": [
+        "e9f7273cfca547ff",
+        "c5c33e1ef6b44b62"
+      ],
+      "wavelength_angstrom": 1.54056,
+      "separation_deg": 0.5,
+      "candidate_lines": [],
+      "scope": "Ideal Cu Kα1 primary-model sticks. Each phase normalized to its strongest line over 8–82°. Report up to ten 10–80° lines ≥5% separated from control lines ≥1% and stronger reported lines. No broadening, texture or thermal effects. Model lattice errors can mimic extra lines. Not unique identifiers."
+    }
+  }
+}

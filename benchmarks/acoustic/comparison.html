@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Element · Ordered acoustic spacers</title>
+<style>
+body{margin:0;color:var(--foreground,#20252b);font:14px/1.45 var(--font-sans,system-ui);font-variant-numeric:tabular-nums}
+main{max-width:840px;margin:auto}
+h2{font-size:18px;margin:0 0 4px;letter-spacing:-.4px}
+p{margin:0 0 12px}small,.sub,.label span{color:var(--muted-foreground,#707780);font-size:12px}
+nav,.key{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+button{background:none;border:1px solid var(--border,#ccd2db);border-radius:var(--radius,6px);font:inherit;font-size:12px;padding:5px 10px;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:var(--secondary,#e5ecf2);font-weight:650;border-color:var(--foreground,#333)}
+.key{font-size:12px;gap:14px;margin:12px 0}
+.key span:before{content:"";border-radius:2px;width:10px;height:10px;background:currentColor;display:inline-block;margin-right:5px}
+.a{color:var(--chart-1,#007785)}.b{color:var(--chart-2,#9254bf)}
+.row{display:grid;grid-template-columns:137px 1fr;gap:14px;border-top:1px solid var(--border,#ddd);padding:8px 0;align-items:center}
+.label{font-weight:550}.label span{display:block;font:11px var(--font-mono,monospace);margin-top:2px}
+.plots{position:relative;display:grid;gap:4px;height:38px;margin-right:44px}
+.line{position:relative;height:17px}
+.line i{display:block;position:absolute;background:currentColor;top:4px;height:9px;border-radius:2px}
+.line b{position:absolute;font-size:12px;font-weight:600;white-space:nowrap;line-height:17px;color:var(--foreground,#30363f);margin-left:5px}
+.rule{position:absolute;height:100%;border-left:1px dashed var(--muted-foreground,#888);z-index:1}
+.zero{position:absolute;height:100%;border-left:1px solid var(--border,#aab)}
+#explain{font-size:13px;margin-top:8px}footer{font-size:12px;color:var(--muted-foreground,#73787f)}
+@media(max-width:490px){.row{grid-template-columns:102px 1fr;gap:4px}.label{font-size:13px}.label span{font-size:10px}.key{gap:10px}.plots{margin-right:38px}button{padding:5px 7px}}
+</style></head>
+<body><main>
+<h2>Five candidates after the first screen</h2>
+<p class="sub">60 arrangements tested · 58 converged · 5 shortlisted · 4 passed both relaxed-ion screens</p>
+<nav aria-label="Quantity"><button aria-pressed="true">Speed gain</button><button aria-pressed="false">Basal mismatch</button><button aria-pressed="false">Excess energy</button></nav>
+<div class="key"><span class="a">CHGNet</span><span class="b">MACE</span><small id="target"></small></div>
+<section id="plot" aria-live="polite"></section>
+<p id="explain"></p>
+<footer>Model predictions only. Both models underestimate the reference speeds of AlN and SiC. No candidate has a verified equilibrium structure or a measured device result.</footer>
+</main>
+<script>
+const data=[["Al₂SiCN₂", "ABABAC-AAAASS", [5.617106, 4.521453], [0.491199, 0.410774], [46.848933, 50.103603]], ["Al₅SiCN₅", "ABABAC-AAAASA", [4.287931, 4.184265], [0.373592, 0.280593], [46.696027, 40.997336]], ["Al₅SiCN₅", "ABABAC-AASAAA", [4.339396, 3.866357], [0.366226, 0.370998], [47.135989, 42.995618]], ["Al₅SiCN₅", "ABABAC-AAASAA", [3.492583, 3.36537], [0.301792, 0.321635], [45.554161, 39.848364]], ["Al₃SiCN₃", "ABAC-AAAS", [-0.33291, 4.071547], [0.429807, 0.430867], [67.435265, 54.506434]]];
+const modes=[
+[-1,6,2,2,'%', 'Dashed line ≥ 2%', 'Longitudinal speed relative to each model’s AlN control. The four six-layer structures exceed the target in both models.'],
+[0,.58,.5,3,'%', 'Dashed line ≤ 0.5%', 'Largest absolute in-plane principal mismatch to AlN. The leading Al₂SiCN₂ arrangement clears the CHGNet limit by only 0.009 percentage points.'],
+[0,70,null,1,'','meV per atom', 'Every shortlisted arrangement has higher energy than the corresponding mixture of AlN and 4H-SiC. These are model estimates against two phases.']
+];
+const buttons=[...document.querySelectorAll('button')];
+function draw(index){
+ const [min,max,target,places,unit,key,note]=modes[index], x=v=>100*(v-min)/(max-min);
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',i===index));
+ document.getElementById('target').textContent=key;
+ document.getElementById('explain').textContent=note;
+ document.getElementById('plot').innerHTML=data.map(([formula,name,...values])=>{
+ const bars=values[index].map((v,i)=>'<div class="line '+(i?'b':'a')+'"><i style="left:'+x(Math.min(v,0))+'%;width:'+Math.abs(x(v)-x(0))+'%"></i><b style="left:'+x(Math.max(v,0))+'%">'+v.toFixed(places)+unit+'</b></div>').join('');
+ return '<div class="row"><div class="label">'+formula+'<span>'+name+'</span></div><div class="plots"><div class="zero" style="left:'+x(0)+'%"></div>'+(target===null?'':'<div class="rule" style="left:'+x(target)+'%"></div>')+bars+'</div></div>';
+ }).join('');
+}
+buttons.forEach((b,i)=>b.onclick=()=>draw(i));draw(0);
+</script></body></html>

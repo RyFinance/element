@@ -1,0 +1,25 @@
+{
+  "revision": "2a562b60d1f9d09ca23bad17fc91d8cc062fecec",
+  "checkpoints": {
+    "chemical_system": {
+      "config": "518a07b6c659ef746fcd9a72884909365b6ad52683d99b1a037883a3e9f2ce96",
+      "model": "4ad21d977c2b776a31c92498c4d1c88d3e1e286deeb941e997af8e082310b80e",
+      "size": 512404276
+    },
+    "mattergen_base": {
+      "config": "08a847bc4728574e75accc8185587201b27aa30d79526e5a560d34348c62e74e",
+      "model": "81668ee12afc1ee1b037f362420730de3460bfd2d36e547585fdcb911a3dfdef",
+      "size": 461370350
+    },
+    "ml_bulk_modulus": {
+      "config": "51f100d2fbbf609bb197598477f6324adcc9b942efbd91eb056dcb4335762c67",
+      "model": "67f7f5e28695776ed285a293b30160f8b546063cbac4a763a36f6ca3f6242db6",
+      "size": 511777406
+    },
+    "chemical_system_energy_above_hull": {
+      "config": "ac00a6a5e988a5ce9ea911a4bd9ea74870ce01eb905bc72c16f3d3e113566d24",
+      "model": "50d4a51b109b178db98de82849d0ad14397b663526b2387caee3a643f27e326a",
+      "size": 562814862
+    }
+  }
+}

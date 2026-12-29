@@ -1,0 +1,9 @@
+{
+  "name":"Lightweight solids · adaptive",
+  "question":"Which small ordered Mg, Al, Si and O cells meet both target bounds?",
+  "hypothesis":"An adaptive search will recover more distinct passing structures per ten attempts than random search.",
+  "policy":"adaptive","elements":["Mg","Al","Si","O"],"budget":10,"max_atoms":16,
+  "density_max":3.7,"bulk_min":85,"density_weight":0.45,"uncertainty_penalty":0.5,
+  "seed":42,"minutes":15,"memory_gb":6,"verify":true,"reuse_cache":false,
+  "settings":{"calculator":"chgnet","steps":80,"fmax":0.03,"stress_tol":0.2,"optimizer":"BFGS","variable_cell":true,"eos":true}
+}
